@@ -25,10 +25,10 @@
     "US"
   ],
   "vote_average": 8.5,
-  "vote_count": 7062,
-  "popularity": 310.0185,
+  "vote_count": 7221,
+  "popularity": 273.9761,
   "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-  "backdrop_path": "/subj7knTn4DeS6KS7qI66EQKe9i.jpg",
+  "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
   "trailer_key": "P3uI5sLosKU",
   "imdb_id": "tt22084616",
   "ratings": {
@@ -36,10 +36,16 @@
     "imdb_votes": 327986,
     "rt": null,
     "metacritic": 66,
-    "refreshed_at": "2026-11-23T12:39:20.650Z"
+    "refreshed_at": "2026-11-30T13:39:53.662Z"
   },
   "providers": {
-    "flatrate": [],
+    "flatrate": [
+      {
+        "name": "Netflix",
+        "slug": "netflix",
+        "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+      }
+    ],
     "rent": [
       {
         "name": "Apple TV Store",
@@ -66,5 +72,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:20.650Z"
+  "providers_refreshed_at": "2026-11-30T13:39:53.663Z"
 }

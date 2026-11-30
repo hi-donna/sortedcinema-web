@@ -25,8 +25,8 @@
     "JP"
   ],
   "vote_average": 7.9,
-  "vote_count": 5134,
-  "popularity": 14.812,
+  "vote_count": 5148,
+  "popularity": 13.3763,
   "poster_path": "/neZ0ykEsPqxamsX6o5QNUFILQrz.jpg",
   "backdrop_path": "/fK40VGYIm7hmKrLJ26fgPQU0qRG.jpg",
   "trailer_key": "Jq4ER-P6NCQ",
@@ -36,7 +36,7 @@
     "imdb_votes": 232830,
     "rt": null,
     "metacritic": 68,
-    "refreshed_at": "2026-11-23T12:39:10.379Z"
+    "refreshed_at": "2026-11-30T13:39:41.493Z"
   },
   "providers": {
     "flatrate": [],
@@ -44,5 +44,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:10.379Z"
+  "providers_refreshed_at": "2026-11-30T13:39:41.493Z"
 }

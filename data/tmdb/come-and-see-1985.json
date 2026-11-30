@@ -26,8 +26,8 @@
     "SU"
   ],
   "vote_average": 8.2,
-  "vote_count": 2039,
-  "popularity": 9.4078,
+  "vote_count": 2045,
+  "popularity": 8.1801,
   "poster_path": "/qNbMsKVzigERgJUbwf8pKyZogpb.jpg",
   "backdrop_path": "/3Na31ta8vDuKOgQuPLdSZLs8bCB.jpg",
   "trailer_key": "UHaSQU-4wss",
@@ -37,7 +37,7 @@
     "imdb_votes": 127084,
     "rt": null,
     "metacritic": null,
-    "refreshed_at": "2026-11-23T12:39:07.185Z"
+    "refreshed_at": "2026-11-30T13:39:38.108Z"
   },
   "providers": {
     "flatrate": [],
@@ -45,5 +45,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:07.185Z"
+  "providers_refreshed_at": "2026-11-30T13:39:38.108Z"
 }

@@ -25,10 +25,10 @@
     "KR"
   ],
   "vote_average": 8.5,
-  "vote_count": 21776,
-  "popularity": 42.7017,
+  "vote_count": 21816,
+  "popularity": 41.7357,
   "poster_path": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
-  "backdrop_path": "/TU9NIjwzjoKPwQHoHshkFcQUCG.jpg",
+  "backdrop_path": "/hiKmpZMGZsrkA3cdce8a7Dpos1j.jpg",
   "trailer_key": "bM9QabAojCg",
   "imdb_id": "tt6751668",
   "ratings": {
@@ -36,15 +36,10 @@
     "imdb_votes": 1200817,
     "rt": null,
     "metacritic": 97,
-    "refreshed_at": "2026-11-23T12:39:05.760Z"
+    "refreshed_at": "2026-11-30T13:39:36.407Z"
   },
   "providers": {
     "flatrate": [
-      {
-        "name": "SonyLIV",
-        "slug": "sonyliv",
-        "logo": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png"
-      },
       {
         "name": "VI movies and tv",
         "slug": "vi-movies-and-tv",
@@ -60,5 +55,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:05.760Z"
+  "providers_refreshed_at": "2026-11-30T13:39:36.407Z"
 }

@@ -26,8 +26,8 @@
     "NZ"
   ],
   "vote_average": 6.6,
-  "vote_count": 961,
-  "popularity": 1.9734,
+  "vote_count": 963,
+  "popularity": 1.9896,
   "poster_path": "/jPKEeHmUuoDnIaRs6VUqSr4qRGR.jpg",
   "backdrop_path": "/amRHDDVQ4Y2kAUnCQREKP6zIJi1.jpg",
   "trailer_key": "Ysde4KaFirk",
@@ -37,7 +37,7 @@
     "imdb_votes": 40325,
     "rt": null,
     "metacritic": 76,
-    "refreshed_at": "2026-11-23T12:39:06.484Z"
+    "refreshed_at": "2026-11-30T13:39:37.289Z"
   },
   "providers": {
     "flatrate": [
@@ -51,5 +51,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:06.484Z"
+  "providers_refreshed_at": "2026-11-30T13:39:37.289Z"
 }

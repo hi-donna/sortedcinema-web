@@ -14,7 +14,7 @@
   "release_date": "2008-12-25",
   "runtime": 186,
   "overview": "A man suffering from anterograde amnesia as a result of a violent attack in the past sets out to avenge his girlfriend's death with the aid of photographs, notes and tattoos all over his body.",
-  "tagline": "Remember Dec 25",
+  "tagline": "",
   "genres": [
     "Action",
     "Romance",
@@ -25,18 +25,18 @@
     "IN"
   ],
   "vote_average": 7,
-  "vote_count": 485,
-  "popularity": 2.1144,
-  "poster_path": "/vBhm6UIfelgHzTNxecQFwzromYS.jpg",
+  "vote_count": 486,
+  "popularity": 1.9437,
+  "poster_path": "/cPLzHxPFRjzNvoyncdtDGBAxjp.jpg",
   "backdrop_path": "/rwywuA4irKO1zoMLBhJJaiUHv3U.jpg",
-  "trailer_key": "jEccwrX6AgQ",
+  "trailer_key": null,
   "imdb_id": "tt1166100",
   "ratings": {
     "imdb": 7.4,
     "imdb_votes": 72941,
     "rt": null,
     "metacritic": null,
-    "refreshed_at": "2026-11-23T12:39:09.867Z"
+    "refreshed_at": "2026-11-30T13:39:40.800Z"
   },
   "providers": {
     "flatrate": [
@@ -77,5 +77,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:09.867Z"
+  "providers_refreshed_at": "2026-11-30T13:39:40.800Z"
 }

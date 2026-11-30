@@ -24,8 +24,8 @@
     "GB"
   ],
   "vote_average": 7.9,
-  "vote_count": 2232,
-  "popularity": 5.1956,
+  "vote_count": 2236,
+  "popularity": 4.9326,
   "poster_path": "/vqnFHTx1phgTAsLfxZoejSbMVHA.jpg",
   "backdrop_path": "/rLLhOCgAjuvlKmjUqVb7P1UAbUI.jpg",
   "trailer_key": "Y7nwySBGqCo",
@@ -35,7 +35,7 @@
     "imdb_votes": 197687,
     "rt": null,
     "metacritic": 97,
-    "refreshed_at": "2026-11-23T12:39:12.406Z"
+    "refreshed_at": "2026-11-30T13:39:43.944Z"
   },
   "providers": {
     "flatrate": [
@@ -60,5 +60,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:12.406Z"
+  "providers_refreshed_at": "2026-11-30T13:39:43.944Z"
 }

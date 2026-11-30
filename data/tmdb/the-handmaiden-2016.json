@@ -25,10 +25,10 @@
     "KR"
   ],
   "vote_average": 8.2,
-  "vote_count": 4606,
-  "popularity": 29.4206,
+  "vote_count": 4614,
+  "popularity": 24.9935,
   "poster_path": "/dLlH4aNHdnmf62umnInL8xPlPzw.jpg",
-  "backdrop_path": "/2b3RNXF7ca9bgX8FrjRBYfLnNQC.jpg",
+  "backdrop_path": "/9o9ci7ZH9chSy8B7YXCBYih8Kkd.jpg",
   "trailer_key": "wYsdzNIcJNc",
   "imdb_id": "tt4016934",
   "ratings": {
@@ -36,7 +36,7 @@
     "imdb_votes": 209087,
     "rt": null,
     "metacritic": 85,
-    "refreshed_at": "2026-11-23T12:39:08.064Z"
+    "refreshed_at": "2026-11-30T13:39:39.494Z"
   },
   "providers": {
     "flatrate": [],
@@ -44,5 +44,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:08.064Z"
+  "providers_refreshed_at": "2026-11-30T13:39:39.494Z"
 }

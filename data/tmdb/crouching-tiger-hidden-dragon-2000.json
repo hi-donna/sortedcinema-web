@@ -26,8 +26,8 @@
     "TW"
   ],
   "vote_average": 7.4,
-  "vote_count": 3802,
-  "popularity": 14.1707,
+  "vote_count": 3813,
+  "popularity": 15.266,
   "poster_path": "/iNDVBFNz4XyYzM9Lwip6atSTFqf.jpg",
   "backdrop_path": "/nSm9cij9VRrGDoZoS16CPnX0FqK.jpg",
   "trailer_key": "q-HrIQLdaNE",
@@ -37,7 +37,7 @@
     "imdb_votes": 298065,
     "rt": null,
     "metacritic": 94,
-    "refreshed_at": "2026-11-23T12:39:14.932Z"
+    "refreshed_at": "2026-11-30T13:39:47.040Z"
   },
   "providers": {
     "flatrate": [
@@ -45,6 +45,11 @@
         "name": "Prime Video",
         "slug": "prime-video",
         "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+      },
+      {
+        "name": "JioHotstar",
+        "slug": "jiohotstar",
+        "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
       },
       {
         "name": "SonyLIV",
@@ -98,5 +103,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:14.932Z"
+  "providers_refreshed_at": "2026-11-30T13:39:47.040Z"
 }

@@ -24,10 +24,10 @@
     "SU"
   ],
   "vote_average": 8.1,
-  "vote_count": 2687,
-  "popularity": 7.9412,
+  "vote_count": 2698,
+  "popularity": 7.6622,
   "poster_path": "/1qhOyf5C4s9ZdvY8d5JDx9DFMeT.jpg",
-  "backdrop_path": "/6yrbWzzrPp7pwz6zHdifspJk8t3.jpg",
+  "backdrop_path": "/mCilWem3lYS16WcE5Idje5Q4lIM.jpg",
   "trailer_key": "JCuwthnCRpg",
   "imdb_id": "tt0079944",
   "ratings": {
@@ -35,7 +35,7 @@
     "imdb_votes": 158399,
     "rt": null,
     "metacritic": 85,
-    "refreshed_at": "2026-11-23T12:39:15.326Z"
+    "refreshed_at": "2026-11-30T13:39:47.870Z"
   },
   "providers": {
     "flatrate": [],
@@ -43,5 +43,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:15.326Z"
+  "providers_refreshed_at": "2026-11-30T13:39:47.870Z"
 }

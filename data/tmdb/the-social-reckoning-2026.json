@@ -23,25 +23,47 @@
   "origin_country": [
     "US"
   ],
-  "vote_average": 7,
-  "vote_count": 146,
-  "popularity": 14.286,
-  "poster_path": "/7jK6NuxVg1XuEV7UdNa6KO03IgZ.jpg",
+  "vote_average": 6.9,
+  "vote_count": 222,
+  "popularity": 64.8011,
+  "poster_path": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
   "backdrop_path": "/wXTaGcqX3jvdXSKCJAkl5jZyrKp.jpg",
   "trailer_key": "R8ANzYpaZaY",
   "imdb_id": "tt37510326",
   "ratings": {
     "imdb": null,
     "imdb_votes": null,
-    "rt": 54,
+    "rt": null,
     "metacritic": null,
-    "refreshed_at": "2026-11-23T12:39:20.862Z"
+    "refreshed_at": "2026-11-30T13:39:53.664Z"
   },
   "providers": {
     "flatrate": [],
-    "rent": [],
-    "buy": [],
+    "rent": [
+      {
+        "name": "Apple TV Store",
+        "slug": "apple-tv-store",
+        "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+      },
+      {
+        "name": "ZEE5",
+        "slug": "zee5",
+        "logo": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png"
+      },
+      {
+        "name": "Prime Video",
+        "slug": "prime-video",
+        "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+      }
+    ],
+    "buy": [
+      {
+        "name": "Apple TV Store",
+        "slug": "apple-tv-store",
+        "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+      }
+    ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:20.862Z"
+  "providers_refreshed_at": "2026-11-30T13:39:53.664Z"
 }

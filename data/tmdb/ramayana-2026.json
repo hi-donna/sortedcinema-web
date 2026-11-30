@@ -12,7 +12,7 @@
   "original_title": "रामायणम्",
   "year": 2026,
   "release_date": "2026-11-05",
-  "runtime": 195,
+  "runtime": 193,
   "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
   "tagline": "Our truth. Our history",
   "genres": [
@@ -25,10 +25,10 @@
     "IN"
   ],
   "vote_average": 7.4,
-  "vote_count": 72,
-  "popularity": 127.0293,
+  "vote_count": 79,
+  "popularity": 74.8797,
   "poster_path": "/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
-  "backdrop_path": "/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
+  "backdrop_path": "/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
   "trailer_key": "AYkPRN874m8",
   "imdb_id": "tt27988879",
   "ratings": {
@@ -36,7 +36,7 @@
     "imdb_votes": null,
     "rt": null,
     "metacritic": null,
-    "refreshed_at": "2026-11-23T12:39:20.985Z"
+    "refreshed_at": "2026-11-30T13:39:54.279Z"
   },
   "providers": {
     "flatrate": [],
@@ -44,5 +44,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:20.985Z"
+  "providers_refreshed_at": "2026-11-30T13:39:54.279Z"
 }

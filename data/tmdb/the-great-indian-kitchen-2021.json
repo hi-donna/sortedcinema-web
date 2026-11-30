@@ -24,7 +24,7 @@
   ],
   "vote_average": 7.5,
   "vote_count": 26,
-  "popularity": 0.6442,
+  "popularity": 0.5876,
   "poster_path": "/4jgiaVOGD8sTjWlwBdx8q5JMJM3.jpg",
   "backdrop_path": "/pyYcByKY5HyRsYdhTyIwFOnO6jT.jpg",
   "trailer_key": "k_E6ctiFn6I",
@@ -34,7 +34,7 @@
     "imdb_votes": 10146,
     "rt": null,
     "metacritic": null,
-    "refreshed_at": "2026-11-23T12:39:08.305Z"
+    "refreshed_at": "2026-11-30T13:39:39.549Z"
   },
   "providers": {
     "flatrate": [
@@ -58,5 +58,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:08.305Z"
+  "providers_refreshed_at": "2026-11-30T13:39:39.549Z"
 }

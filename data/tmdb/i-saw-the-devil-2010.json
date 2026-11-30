@@ -24,8 +24,8 @@
     "KR"
   ],
   "vote_average": 7.8,
-  "vote_count": 3252,
-  "popularity": 9.3058,
+  "vote_count": 3259,
+  "popularity": 8.8135,
   "poster_path": "/zp5NrmYp80axIGiEiYPmm1CW6uH.jpg",
   "backdrop_path": "/dXDFWWxiEb6tg4ojMWQJrSI0Tun.jpg",
   "trailer_key": "xwWgp1bqVwE",
@@ -35,7 +35,7 @@
     "imdb_votes": 169305,
     "rt": null,
     "metacritic": 67,
-    "refreshed_at": "2026-11-23T12:39:06.773Z"
+    "refreshed_at": "2026-11-30T13:39:37.704Z"
   },
   "providers": {
     "flatrate": [
@@ -48,11 +48,16 @@
         "name": "aha",
         "slug": "aha",
         "logo": "/i8cMQ9Hw8oDcOO4rV6GYlO7VBDH.png"
+      },
+      {
+        "name": "JioHotstar",
+        "slug": "jiohotstar",
+        "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
       }
     ],
     "rent": [],
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:06.773Z"
+  "providers_refreshed_at": "2026-11-30T13:39:37.704Z"
 }

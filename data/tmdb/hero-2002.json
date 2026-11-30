@@ -27,9 +27,9 @@
     "HK"
   ],
   "vote_average": 7.5,
-  "vote_count": 2650,
-  "popularity": 11.3571,
-  "poster_path": "/vxgZto2Cz7ILHAlmRXt50I2brB2.jpg",
+  "vote_count": 2655,
+  "popularity": 10.0169,
+  "poster_path": "/1NBtOH3KPU9UUp1vzVHJ8qzdW88.jpg",
   "backdrop_path": "/jDz6RYN3nKYtlo7J9IMvGoJit7B.jpg",
   "trailer_key": "MgsddFEe9Oc",
   "imdb_id": "tt0299977",
@@ -38,7 +38,7 @@
     "imdb_votes": 195588,
     "rt": null,
     "metacritic": 85,
-    "refreshed_at": "2026-11-23T12:39:15.080Z"
+    "refreshed_at": "2026-11-30T13:39:47.368Z"
   },
   "providers": {
     "flatrate": [],
@@ -46,5 +46,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:15.080Z"
+  "providers_refreshed_at": "2026-11-30T13:39:47.368Z"
 }

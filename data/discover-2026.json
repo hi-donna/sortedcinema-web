@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-23T12:39:24.798Z",
+  "generated_at": "2026-11-30T13:40:01.099Z",
   "region": "IN",
   "year": 2026,
   "streaming": [
     {
-      "key": "never-surrender-2026",
-      "tmdb_id": 1616687,
+      "key": "spider-man-brand-new-day-2026",
+      "tmdb_id": 969681,
       "media": "movie",
-      "title": "Never Surrender",
-      "original_title": "Serangan Balik",
+      "title": "Spider-Man: Brand New Day",
+      "original_title": "Spider-Man: Brand New Day",
       "year": 2026,
-      "release_date": "2026-11-12",
-      "overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
-      "poster_path": "/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
-      "backdrop_path": "/bjt53Hjqwl9VrtJkDv39GwmE1QN.jpg",
-      "vote_average": 6.8,
-      "vote_count": 78,
-      "original_language": "id",
+      "release_date": "2026-07-30",
+      "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
+      "poster_path": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
+      "vote_average": 8.5,
+      "vote_count": 7221,
+      "original_language": "en",
       "genre_ids": [
+        878,
         28,
-        80,
-        53
+        12
       ],
       "providers": {
         "flatrate": [
@@ -30,28 +30,53 @@
             "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
           }
         ],
-        "rent": [],
-        "buy": [],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "slug": "apple-tv-store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "ZEE5",
+            "slug": "zee5",
+            "logo": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png"
+          },
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "slug": "apple-tv-store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          }
+        ],
         "free": []
       }
     },
     {
-      "key": "guarding-stars-2026",
-      "tmdb_id": 1551025,
+      "key": "steps-2026",
+      "tmdb_id": 1595124,
       "media": "movie",
-      "title": "Guarding Stars",
-      "original_title": "Guarding Stars",
+      "title": "Steps",
+      "original_title": "Steps",
       "year": 2026,
-      "release_date": "2026-11-18",
-      "overview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
-      "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
-      "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "vote_average": 6.9,
-      "vote_count": 103,
+      "release_date": "2026-11-20",
+      "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
+      "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
+      "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
+      "vote_average": 7.2,
+      "vote_count": 147,
       "original_language": "en",
       "genre_ids": [
-        10749,
-        35
+        16,
+        10751,
+        35,
+        12,
+        14
       ],
       "providers": {
         "flatrate": [
@@ -78,7 +103,7 @@
       "poster_path": "/wXln4DUrwcyjcFPwgQxFPYTlG1Z.jpg",
       "backdrop_path": "/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
       "vote_average": 6.2,
-      "vote_count": 256,
+      "vote_count": 274,
       "original_language": "es",
       "genre_ids": [
         28,
@@ -99,23 +124,181 @@
       }
     },
     {
-      "key": "a-story-of-derry-2026",
-      "tmdb_id": 1813355,
+      "key": "the-mosquito-bowl-2026",
+      "tmdb_id": 1458300,
       "media": "movie",
-      "title": "A Story of Derry",
-      "original_title": "A Story of Derry",
+      "title": "The Mosquito Bowl",
+      "original_title": "The Mosquito Bowl",
       "year": 2026,
-      "release_date": "2026-10-31",
-      "overview": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
-      "poster_path": "/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
-      "backdrop_path": "/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
-      "vote_average": 6.6,
-      "vote_count": 149,
+      "release_date": "2026-10-29",
+      "overview": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
+      "poster_path": "/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
+      "backdrop_path": "/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
+      "vote_average": 7.5,
+      "vote_count": 119,
       "original_language": "en",
       "genre_ids": [
-        18,
+        10752,
+        18
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "slug": "netflix",
+            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "way-of-the-warrior-kid-2026",
+      "tmdb_id": 1280115,
+      "media": "movie",
+      "title": "Way of the Warrior Kid",
+      "original_title": "Way of the Warrior Kid",
+      "year": 2026,
+      "release_date": "2026-11-25",
+      "overview": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
+      "poster_path": "/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
+      "backdrop_path": "/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "vote_average": 7.9,
+      "vote_count": 98,
+      "original_language": "en",
+      "genre_ids": [
+        18
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Apple TV",
+            "slug": "apple-tv",
+            "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+          },
+          {
+            "name": "Apple TV on Prime",
+            "slug": "apple-tv-on-prime",
+            "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "guarding-stars-2026",
+      "tmdb_id": 1551025,
+      "media": "movie",
+      "title": "Guarding Stars",
+      "original_title": "Guarding Stars",
+      "year": 2026,
+      "release_date": "2026-11-18",
+      "overview": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
+      "poster_path": "/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
+      "backdrop_path": "/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "vote_average": 6.8,
+      "vote_count": 179,
+      "original_language": "en",
+      "genre_ids": [
+        10749,
+        35
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "slug": "netflix",
+            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "never-surrender-2026",
+      "tmdb_id": 1616687,
+      "media": "movie",
+      "title": "Never Surrender",
+      "original_title": "Serangan Balik",
+      "year": 2026,
+      "release_date": "2026-11-12",
+      "overview": "When a deadly gang descends on his remote home, a guilt-ridden veteran and the estranged grandchildren he barely knows must unite to survive.",
+      "poster_path": "/hKROmLddpzpjkxKKVFYFRAOXX1b.jpg",
+      "backdrop_path": "/hir35iIjs1FIzp7PrY1JK2Eg40n.jpg",
+      "vote_average": 6.9,
+      "vote_count": 91,
+      "original_language": "id",
+      "genre_ids": [
+        28,
+        80,
+        53
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "slug": "netflix",
+            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "the-hunchback-soul-of-paris-2026",
+      "tmdb_id": 1480665,
+      "media": "movie",
+      "title": "The Hunchback, Soul of Paris",
+      "original_title": "Quasimodo, l'âme de Paris",
+      "year": 2026,
+      "release_date": "2026-11-27",
+      "overview": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
+      "poster_path": "/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+      "backdrop_path": "/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "vote_average": 6.6,
+      "vote_count": 71,
+      "original_language": "fr",
+      "genre_ids": [
+        18
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "slug": "netflix",
+            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "obsession-2026",
+      "tmdb_id": 1339713,
+      "media": "movie",
+      "title": "Obsession",
+      "original_title": "Obsession",
+      "year": 2026,
+      "release_date": "2026-05-29",
+      "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
+      "poster_path": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+      "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "vote_average": 8.2,
+      "vote_count": 6802,
+      "original_language": "en",
+      "genre_ids": [
         27,
-        9648
+        53
       ],
       "providers": {
         "flatrate": [
@@ -125,8 +308,25 @@
             "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
           }
         ],
-        "rent": [],
-        "buy": [],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "slug": "apple-tv-store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "slug": "apple-tv-store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          }
+        ],
         "free": []
       }
     },
@@ -140,13 +340,44 @@
       "release_date": "2026-10-29",
       "overview": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
       "poster_path": "/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
-      "backdrop_path": "/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
-      "vote_average": 6.5,
-      "vote_count": 249,
+      "backdrop_path": "/uAe2LEuZ2xg312FY7D8Ei4bl0aG.jpg",
+      "vote_average": 6.6,
+      "vote_count": 283,
       "original_language": "en",
       "genre_ids": [
         28,
         53
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "clashing-through-the-snow-2026",
+      "tmdb_id": 1611767,
+      "media": "movie",
+      "title": "Clashing Through the Snow",
+      "original_title": "Clashing Through the Snow",
+      "year": 2026,
+      "release_date": "2026-11-23",
+      "overview": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
+      "poster_path": "/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
+      "backdrop_path": "/b3MbHuttVNFZgGp3whfo6Pk3yYV.jpg",
+      "vote_average": 6.2,
+      "vote_count": 100,
+      "original_language": "en",
+      "genre_ids": [
+        10749,
+        35
       ],
       "providers": {
         "flatrate": [
@@ -171,9 +402,9 @@
       "release_date": "2026-03-26",
       "overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
       "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-      "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
+      "backdrop_path": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
       "vote_average": 8.6,
-      "vote_count": 9000,
+      "vote_count": 9083,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -210,150 +441,23 @@
       }
     },
     {
-      "key": "perfect-liars-2026",
-      "tmdb_id": 1568060,
+      "key": "a-story-of-derry-2026",
+      "tmdb_id": 1813355,
       "media": "movie",
-      "title": "Perfect Liars",
-      "original_title": "Perfectos mentirosos",
+      "title": "A Story of Derry",
+      "original_title": "A Story of Derry",
       "year": 2026,
-      "release_date": "2026-11-20",
-      "overview": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face.",
-      "poster_path": "/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
-      "backdrop_path": "/m4i6oWU1LoAkYVuV37L7UyI2tcy.jpg",
-      "vote_average": 7.5,
-      "vote_count": 31,
-      "original_language": "es",
+      "release_date": "2026-10-31",
+      "overview": "Hundreds of years before Pennywise, three youngsters venture into the Western Wood...where they encounter a terrifying ancient spirit.",
+      "poster_path": "/4PtzGcegF5Po1NmDAW9IklyvAUh.jpg",
+      "backdrop_path": "/z26LxXDMmAIzKr06FPDudCJyvsM.jpg",
+      "vote_average": 6.7,
+      "vote_count": 155,
+      "original_language": "en",
       "genre_ids": [
         18,
-        10749,
-        53
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "heartland-2026",
-      "tmdb_id": 1543469,
-      "media": "movie",
-      "title": "Heartland",
-      "original_title": "Heartland",
-      "year": 2026,
-      "release_date": "2026-11-13",
-      "overview": "Former country music legend Misty Jones returns to Nashville to unravel the truth behind her rising-star niece's disappearance.",
-      "poster_path": "/zhxlzxBlO1sWB1rPn7RmAoeQ2na.jpg",
-      "backdrop_path": "/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "vote_average": 6.2,
-      "vote_count": 122,
-      "original_language": "en",
-      "genre_ids": [
-        53,
-        9648
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Netflix",
-            "slug": "netflix",
-            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "steps-2026",
-      "tmdb_id": 1595124,
-      "media": "movie",
-      "title": "Steps",
-      "original_title": "Steps",
-      "year": 2026,
-      "release_date": "2026-11-20",
-      "overview": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
-      "poster_path": "/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
-      "backdrop_path": "/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
-      "vote_average": 6.8,
-      "vote_count": 60,
-      "original_language": "en",
-      "genre_ids": [
-        16,
-        10751,
-        35,
-        12,
-        14
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Netflix",
-            "slug": "netflix",
-            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "drive-the-pretenders-2026",
-      "tmdb_id": 1596275,
-      "media": "movie",
-      "title": "Drive - The Pretenders",
-      "original_title": "Drive – The Pretenders",
-      "year": 2026,
-      "release_date": "2026-10-27",
-      "overview": "A young mechanic fakes an engagement with racing's most scandalous star — officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything — including what's already become so much more than just a deal.",
-      "poster_path": "/s9syckECnUYhKePQ1A0DC0mFVZ9.jpg",
-      "backdrop_path": "/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
-      "vote_average": 7.6,
-      "vote_count": 190,
-      "original_language": "de",
-      "genre_ids": [
-        10749,
-        53
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "obsession-2026",
-      "tmdb_id": 1339713,
-      "media": "movie",
-      "title": "Obsession",
-      "original_title": "Obsession",
-      "year": 2026,
-      "release_date": "2026-05-29",
-      "overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price.",
-      "poster_path": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-      "backdrop_path": "/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "vote_average": 8.2,
-      "vote_count": 6723,
-      "original_language": "en",
-      "genre_ids": [
         27,
-        53
+        9648
       ],
       "providers": {
         "flatrate": [
@@ -361,60 +465,6 @@
             "name": "JioHotstar",
             "slug": "jiohotstar",
             "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
-          }
-        ],
-        "rent": [
-          {
-            "name": "Apple TV Store",
-            "slug": "apple-tv-store",
-            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-          },
-          {
-            "name": "ZEE5",
-            "slug": "zee5",
-            "logo": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png"
-          },
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-          }
-        ],
-        "buy": [
-          {
-            "name": "Apple TV Store",
-            "slug": "apple-tv-store",
-            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-          }
-        ],
-        "free": []
-      }
-    },
-    {
-      "key": "madden-2026",
-      "tmdb_id": 1131943,
-      "media": "movie",
-      "title": "Madden",
-      "original_title": "Madden",
-      "year": 2026,
-      "release_date": "2026-11-18",
-      "overview": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
-      "poster_path": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
-      "backdrop_path": "/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "vote_average": 6.8,
-      "vote_count": 50,
-      "original_language": "en",
-      "genre_ids": [
-        18,
-        36,
-        35
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
           }
         ],
         "rent": [],
@@ -434,7 +484,7 @@
       "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
       "backdrop_path": "/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
       "vote_average": 8.2,
-      "vote_count": 2912,
+      "vote_count": 2940,
       "original_language": "en",
       "genre_ids": [
         16,
@@ -467,7 +517,7 @@
       "poster_path": "/enz3WLx5QU1FUyhXZld04QWIc6N.jpg",
       "backdrop_path": "/iGViga8sDCET1S6GfwOlAbuhSGQ.jpg",
       "vote_average": 8.2,
-      "vote_count": 1632,
+      "vote_count": 1660,
       "original_language": "ko",
       "genre_ids": [
         27,
@@ -510,31 +560,92 @@
       }
     },
     {
-      "key": "moana-2026",
-      "tmdb_id": 1108427,
+      "key": "perfect-liars-2026",
+      "tmdb_id": 1568060,
       "media": "movie",
-      "title": "Moana",
-      "original_title": "Moana",
+      "title": "Perfect Liars",
+      "original_title": "Perfectos mentirosos",
       "year": 2026,
-      "release_date": "2026-07-10",
-      "overview": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
-      "poster_path": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
-      "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
-      "vote_average": 7.4,
-      "vote_count": 1089,
-      "original_language": "en",
+      "release_date": "2026-11-20",
+      "overview": "Jude Derry arrives at the exclusive Tagus university with a hidden mission: to infiltrate the circle of the Cash brothers and uncover the truth about her brother's death. What begins as revenge turns into a dangerous triangle of seduction, forbidden attraction and lies, drawing her toward a truth she may not be ready to face.",
+      "poster_path": "/kej8EipJOvfHUHFg5wtT7gQ6bNb.jpg",
+      "backdrop_path": "/qKFLZz7rnZAJuyZ9HVEhwIINftz.jpg",
+      "vote_average": 7.1,
+      "vote_count": 53,
+      "original_language": "es",
       "genre_ids": [
-        10751,
-        14,
-        35,
-        12
+        18,
+        10749,
+        53
       ],
       "providers": {
         "flatrate": [
           {
-            "name": "JioHotstar",
-            "slug": "jiohotstar",
-            "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "drive-the-pretenders-2026",
+      "tmdb_id": 1596275,
+      "media": "movie",
+      "title": "Drive - The Pretenders",
+      "original_title": "Drive – The Pretenders",
+      "year": 2026,
+      "release_date": "2026-10-27",
+      "overview": "A young mechanic fakes an engagement with racing's most scandalous star — officially for his reputation, secretly for her own shot behind the wheel. But soon the lie threatens to destroy everything — including what's already become so much more than just a deal.",
+      "poster_path": "/s9syckECnUYhKePQ1A0DC0mFVZ9.jpg",
+      "backdrop_path": "/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
+      "vote_average": 7.6,
+      "vote_count": 198,
+      "original_language": "de",
+      "genre_ids": [
+        10749,
+        53
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "a-dogs-perfect-christmas-2026",
+      "tmdb_id": 1570488,
+      "media": "movie",
+      "title": "A Dog's Perfect Christmas",
+      "original_title": "A Dog's Perfect Christmas",
+      "year": 2026,
+      "release_date": "2026-11-04",
+      "overview": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve.",
+      "poster_path": "/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+      "backdrop_path": "/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+      "vote_average": 7,
+      "vote_count": 95,
+      "original_language": "en",
+      "genre_ids": [
+        35,
+        18
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "slug": "netflix",
+            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
           }
         ],
         "rent": [],
@@ -554,7 +665,7 @@
       "poster_path": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
       "backdrop_path": "/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
       "vote_average": 7.4,
-      "vote_count": 4065,
+      "vote_count": 4108,
       "original_language": "en",
       "genre_ids": [
         878,
@@ -596,35 +707,74 @@
       }
     },
     {
-      "key": "matchbox-the-movie-2026",
-      "tmdb_id": 1148365,
+      "key": "avatar-aang-the-last-airbender-2026",
+      "tmdb_id": 980431,
       "media": "movie",
-      "title": "Matchbox the Movie",
-      "original_title": "Matchbox the Movie",
+      "title": "Avatar Aang: The Last Airbender",
+      "original_title": "Avatar Aang: The Last Airbender",
       "year": 2026,
-      "release_date": "2026-10-09",
-      "overview": "When a group of former childhood friends reconnect, their reunion takes a wild turn as they stumble upon a dangerous international plot—and must save the world.",
-      "poster_path": "/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
-      "backdrop_path": "/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
-      "vote_average": 7.5,
-      "vote_count": 679,
+      "release_date": "2026-07-26",
+      "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
+      "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+      "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+      "vote_average": 9,
+      "vote_count": 1485,
       "original_language": "en",
       "genre_ids": [
-        28,
-        35,
-        12
+        16,
+        12,
+        14,
+        28
       ],
       "providers": {
         "flatrate": [
           {
-            "name": "Apple TV",
-            "slug": "apple-tv",
-            "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          }
+        ],
+        "rent": [],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "slug": "apple-tv-store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "key": "backrooms-2026",
+      "tmdb_id": 1083381,
+      "media": "movie",
+      "title": "Backrooms",
+      "original_title": "Backrooms",
+      "year": 2026,
+      "release_date": "2026-06-12",
+      "overview": "A strange doorway appears in the basement of a furniture showroom.",
+      "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "backdrop_path": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+      "vote_average": 7,
+      "vote_count": 4217,
+      "original_language": "en",
+      "genre_ids": [
+        27,
+        9648,
+        878
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "SonyLIV",
+            "slug": "sonyliv",
+            "logo": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png"
           },
           {
-            "name": "Apple TV on Prime",
-            "slug": "apple-tv-on-prime",
-            "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+            "name": "Sonyliv on Prime",
+            "slug": "sonyliv-on-prime",
+            "logo": "/944iNBWJZwKT1lfO3y2oEqquQjG.png"
           }
         ],
         "rent": [],
@@ -644,7 +794,7 @@
       "poster_path": "/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
       "backdrop_path": "/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
       "vote_average": 7.5,
-      "vote_count": 1419,
+      "vote_count": 1427,
       "original_language": "en",
       "genre_ids": [
         12,
@@ -689,6 +839,39 @@
       }
     },
     {
+      "key": "moana-2026",
+      "tmdb_id": 1108427,
+      "media": "movie",
+      "title": "Moana",
+      "original_title": "Moana",
+      "year": 2026,
+      "release_date": "2026-07-10",
+      "overview": "Teenage Moana answers the Ocean's call and, for the first time, voyages beyond the reef of her island of Motunui with infamous demigod Maui on an unforgettable journey to restore prosperity to her people.",
+      "poster_path": "/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
+      "backdrop_path": "/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
+      "vote_average": 7.4,
+      "vote_count": 1105,
+      "original_language": "en",
+      "genre_ids": [
+        10751,
+        14,
+        35,
+        12
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "JioHotstar",
+            "slug": "jiohotstar",
+            "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
       "key": "jailer-2-2026",
       "tmdb_id": 1234139,
       "media": "movie",
@@ -700,7 +883,7 @@
       "poster_path": "/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
       "backdrop_path": "/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
       "vote_average": 8,
-      "vote_count": 40,
+      "vote_count": 44,
       "original_language": "ta",
       "genre_ids": [
         28,
@@ -721,34 +904,43 @@
       }
     },
     {
-      "key": "avatar-aang-the-last-airbender-2026",
-      "tmdb_id": 980431,
+      "key": "michael-2026",
+      "tmdb_id": 936075,
       "media": "movie",
-      "title": "Avatar Aang: The Last Airbender",
-      "original_title": "Avatar Aang: The Last Airbender",
+      "title": "Michael",
+      "original_title": "Michael",
       "year": 2026,
-      "release_date": "2026-07-26",
-      "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
-      "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-      "backdrop_path": "/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-      "vote_average": 9,
-      "vote_count": 1471,
+      "release_date": "2026-04-23",
+      "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+      "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+      "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "vote_average": 8.6,
+      "vote_count": 4812,
       "original_language": "en",
       "genre_ids": [
-        16,
-        12,
-        14,
-        28
+        10402,
+        18
       ],
       "providers": {
         "flatrate": [
           {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "name": "JioHotstar",
+            "slug": "jiohotstar",
+            "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
           }
         ],
-        "rent": [],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "slug": "apple-tv-store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
         "buy": [
           {
             "name": "Apple TV Store",
@@ -760,217 +952,72 @@
       }
     },
     {
-      "key": "backrooms-2026",
-      "tmdb_id": 1083381,
+      "key": "matchbox-the-movie-2026",
+      "tmdb_id": 1148365,
       "media": "movie",
-      "title": "Backrooms",
-      "original_title": "Backrooms",
+      "title": "Matchbox the Movie",
+      "original_title": "Matchbox the Movie",
       "year": 2026,
-      "release_date": "2026-06-12",
-      "overview": "A strange doorway appears in the basement of a furniture showroom.",
-      "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-      "backdrop_path": "/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "vote_average": 7,
-      "vote_count": 4166,
+      "release_date": "2026-10-09",
+      "overview": "When a group of former childhood friends reconnect, their reunion takes a wild turn as they stumble upon a dangerous international plot—and must save the world.",
+      "poster_path": "/aHhHRz6nOpwkqJs5ASeRGAdK2dt.jpg",
+      "backdrop_path": "/jdJsnhHfkIi3J7jwfiCFT4gXNx5.jpg",
+      "vote_average": 7.5,
+      "vote_count": 698,
       "original_language": "en",
       "genre_ids": [
-        27,
-        9648,
-        878
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "SonyLIV",
-            "slug": "sonyliv",
-            "logo": "/coM4QWbmIOa0xJ5cGR9BRmoV25B.png"
-          },
-          {
-            "name": "Sonyliv on Prime",
-            "slug": "sonyliv-on-prime",
-            "logo": "/944iNBWJZwKT1lfO3y2oEqquQjG.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "collision-course-2026",
-      "tmdb_id": 1571955,
-      "media": "movie",
-      "title": "Collision Course",
-      "original_title": "Colisión",
-      "year": 2026,
-      "release_date": "2026-10-30",
-      "overview": "Spain, 2013. After robbing a bank, a getaway crash reveals the hidden side of each thief, exposing betrayals and lies that began long before the heist.",
-      "poster_path": "/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
-      "backdrop_path": "/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
-      "vote_average": 6.3,
-      "vote_count": 126,
-      "original_language": "es",
-      "genre_ids": [
-        53,
-        18,
-        80
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Netflix",
-            "slug": "netflix",
-            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "pinocchio-unstrung-2026",
-      "tmdb_id": 1232569,
-      "media": "movie",
-      "title": "Pinocchio: Unstrung",
-      "original_title": "Pinocchio: Unstrung",
-      "year": 2026,
-      "release_date": "2026-07-22",
-      "overview": "Influenced by a sinister Cricket and created by Geppetto, Pinocchio launches a violent crusade to carve himself into a real boy like his brother James, one piece at a time.",
-      "poster_path": "/hJNdizFlxOW89edX3Rzr6OliSFI.jpg",
-      "backdrop_path": "/7RsPdXLDNugDIlwXPVeeprNfMx.jpg",
-      "vote_average": 6.3,
-      "vote_count": 180,
-      "original_language": "en",
-      "genre_ids": [
-        27,
-        14,
-        9648
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          }
-        ],
-        "rent": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-          }
-        ],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "the-awakening-2026",
-      "tmdb_id": 1657630,
-      "media": "movie",
-      "title": "The Awakening",
-      "original_title": "El despertar",
-      "year": 2026,
-      "release_date": "2026-10-29",
-      "overview": "An elite military unit on a mission in the South American jungle encounters a deadly supernatural force revealing an ancient presence that continues to claim anyone who dares enter its domain.",
-      "poster_path": "/AhP971WogMHbF5iKJPKi6e6oaya.jpg",
-      "backdrop_path": "/4pYKqctQvvdyhuGjiK4szH9jEv9.jpg",
-      "vote_average": 6.5,
-      "vote_count": 128,
-      "original_language": "es",
-      "genre_ids": [
-        27,
         28,
-        10752,
-        14,
-        53
+        35,
+        12
       ],
       "providers": {
         "flatrate": [
           {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+            "name": "Apple TV",
+            "slug": "apple-tv",
+            "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
           },
           {
-            "name": "JioHotstar",
-            "slug": "jiohotstar",
-            "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
+            "name": "Apple TV on Prime",
+            "slug": "apple-tv-on-prime",
+            "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
           }
         ],
-        "rent": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-          }
-        ],
+        "rent": [],
         "buy": [],
         "free": []
       }
     },
     {
-      "key": "a-dogs-perfect-christmas-2026",
-      "tmdb_id": 1570488,
+      "key": "rosebush-pruning-2026",
+      "tmdb_id": 1130948,
       "media": "movie",
-      "title": "A Dog's Perfect Christmas",
-      "original_title": "A Dog's Perfect Christmas",
+      "title": "Rosebush Pruning",
+      "original_title": "Rosebush Pruning",
       "year": 2026,
-      "release_date": "2026-11-04",
-      "overview": "When a medical emergency pulls the Goss family apart, determined dog Winstead will do all he can to bring his humans back together before Christmas Eve.",
-      "poster_path": "/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
-      "backdrop_path": "/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "vote_average": 7.1,
-      "vote_count": 82,
+      "release_date": "2026-08-21",
+      "overview": "When an American heir living in a luxurious Spanish villa decides to move in with his girlfriend, his departure triggers a family collapse as his brother uncovers the truth behind their mother's tragic death.",
+      "poster_path": "/rsHEVjzxU8cxz1sm3vboj99daNv.jpg",
+      "backdrop_path": "/vcZ3UUVmFNk90DBSrTBlTKCdbbE.jpg",
+      "vote_average": 5.5,
+      "vote_count": 79,
       "original_language": "en",
       "genre_ids": [
         35,
-        18
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Netflix",
-            "slug": "netflix",
-            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "crawlers-2026",
-      "tmdb_id": 1376400,
-      "media": "movie",
-      "title": "Crawlers",
-      "original_title": "Crawlers",
-      "year": 2026,
-      "release_date": "2026-09-24",
-      "overview": "Tenants at Paradiso Palms apartments fight a deadly spider invasion while the cunning building manager might be their only hope for survival.",
-      "poster_path": "/lNXeEpg4yLSRwXwOeR5lbPgwbqL.jpg",
-      "backdrop_path": "/ayJsUQ4bEG6yY0UB6lMboiaDfYE.jpg",
-      "vote_average": 6.1,
-      "vote_count": 64,
-      "original_language": "en",
-      "genre_ids": [
-        27,
+        18,
         53
       ],
       "providers": {
         "flatrate": [
           {
-            "name": "Lionsgate Play on Apple TV",
-            "slug": "lionsgate-play-on-apple-tv",
-            "logo": "/55QivoAtXrlpjQpTFmXaGRSEsjR.png"
+            "name": "MUBI",
+            "slug": "mubi",
+            "logo": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png"
           },
           {
-            "name": "Lionsgate Play on Prime",
-            "slug": "lionsgate-play-on-prime",
-            "logo": "/w4gcxwOsvrlWQ2nhQ3Rk6xdS4VW.png"
+            "name": "MUBI on Prime",
+            "slug": "mubi-on-prime",
+            "logo": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png"
           }
         ],
         "rent": [
@@ -980,38 +1027,6 @@
             "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
           }
         ],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "allen-2026",
-      "tmdb_id": 1518204,
-      "media": "movie",
-      "title": "Allen",
-      "original_title": "Allen",
-      "year": 2026,
-      "release_date": "2026-11-12",
-      "overview": "20 years after his encounter with an alien, Petey never moved on. Now his old friend has returned, and the reason why is complicated — and unexpected.",
-      "poster_path": "/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
-      "backdrop_path": "/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
-      "vote_average": 6.5,
-      "vote_count": 69,
-      "original_language": "en",
-      "genre_ids": [
-        878,
-        12,
-        35
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Netflix",
-            "slug": "netflix",
-            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          }
-        ],
-        "rent": [],
         "buy": [],
         "free": []
       }
@@ -1028,7 +1043,7 @@
       "poster_path": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
       "backdrop_path": "/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
       "vote_average": 8.2,
-      "vote_count": 4000,
+      "vote_count": 4018,
       "original_language": "en",
       "genre_ids": [
         10751,
@@ -1068,21 +1083,119 @@
       }
     },
     {
-      "key": "gajab-raat-2026",
-      "tmdb_id": 1453407,
+      "key": "heartland-2026",
+      "tmdb_id": 1543469,
       "media": "movie",
-      "title": "Gajab Raat",
-      "original_title": "ग़ज़ब रात",
+      "title": "Heartland",
+      "original_title": "Heartland",
       "year": 2026,
-      "release_date": "2026-10-23",
-      "overview": "A corrupt, troubled cop's night spirals out of control when a reluctant act of mercy toward an injured girl pulls him into a deadly web of crime.",
-      "poster_path": "/e4N7M52cBbyi24xLga8yI6yt1u1.jpg",
-      "backdrop_path": "/8I4YFWgi9IZW4VUi398A0BqLnm.jpg",
-      "vote_average": 6.1,
-      "vote_count": 21,
-      "original_language": "hi",
+      "release_date": "2026-11-13",
+      "overview": "Former country music legend Misty Jones returns to Nashville to unravel the truth behind her rising-star niece's disappearance.",
+      "poster_path": "/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
+      "backdrop_path": "/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
+      "vote_average": 6.2,
+      "vote_count": 143,
+      "original_language": "en",
       "genre_ids": [
         53,
+        9648
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Netflix",
+            "slug": "netflix",
+            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "madden-2026",
+      "tmdb_id": 1131943,
+      "media": "movie",
+      "title": "Madden",
+      "original_title": "Madden",
+      "year": 2026,
+      "release_date": "2026-11-18",
+      "overview": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
+      "poster_path": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+      "backdrop_path": "/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+      "vote_average": 6.5,
+      "vote_count": 83,
+      "original_language": "en",
+      "genre_ids": [
+        18,
+        36,
+        35
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "hoppers-2026",
+      "tmdb_id": 1327819,
+      "media": "movie",
+      "title": "Hoppers",
+      "original_title": "Hoppers",
+      "year": 2026,
+      "release_date": "2026-03-06",
+      "overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
+      "poster_path": "/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+      "backdrop_path": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+      "vote_average": 8.1,
+      "vote_count": 2560,
+      "original_language": "en",
+      "genre_ids": [
+        16,
+        12,
+        35,
+        10751,
+        878
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "JioHotstar",
+            "slug": "jiohotstar",
+            "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "collision-course-2026",
+      "tmdb_id": 1571955,
+      "media": "movie",
+      "title": "Collision Course",
+      "original_title": "Colisión",
+      "year": 2026,
+      "release_date": "2026-10-30",
+      "overview": "Spain, 2013. After robbing a bank, a getaway crash reveals the hidden side of each thief, exposing betrayals and lies that began long before the heist.",
+      "poster_path": "/s2eAK0uiODjlNUSIiOBwdp3at2u.jpg",
+      "backdrop_path": "/uI3kWI7kGW5E0F8WduewgQYPt34.jpg",
+      "vote_average": 6.3,
+      "vote_count": 137,
+      "original_language": "es",
+      "genre_ids": [
+        53,
+        18,
         80
       ],
       "providers": {
@@ -1099,34 +1212,31 @@
       }
     },
     {
-      "key": "snoopy-presents-12-days-of-snoopy-2026",
-      "tmdb_id": 1780407,
+      "key": "swapped-2026",
+      "tmdb_id": 1007757,
       "media": "movie",
-      "title": "Snoopy Presents: 12 Days of Snoopy",
-      "original_title": "Snoopy Presents: 12 Days of Snoopy",
+      "title": "Swapped",
+      "original_title": "Swapped",
       "year": 2026,
-      "release_date": "2026-11-13",
-      "overview": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
-      "poster_path": "/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
-      "backdrop_path": "/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
-      "vote_average": 7.9,
-      "vote_count": 31,
+      "release_date": "2026-05-01",
+      "overview": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
+      "poster_path": "/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
+      "backdrop_path": "/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
+      "vote_average": 8.8,
+      "vote_count": 2324,
       "original_language": "en",
       "genre_ids": [
+        12,
         16,
-        10751
+        10751,
+        14
       ],
       "providers": {
         "flatrate": [
           {
-            "name": "Apple TV",
-            "slug": "apple-tv",
-            "logo": "/v9SnyvYt0U3KGgBH3Sbh3z4yODe.png"
-          },
-          {
-            "name": "Apple TV on Prime",
-            "slug": "apple-tv-on-prime",
-            "logo": "/giKLP7saeUA0WykEPRyZUcOVv92.png"
+            "name": "Netflix",
+            "slug": "netflix",
+            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
           }
         ],
         "rent": [],
@@ -1135,21 +1245,140 @@
       }
     },
     {
-      "key": "michael-2026",
-      "tmdb_id": 936075,
+      "key": "the-mandalorian-and-grogu-2026",
+      "tmdb_id": 1228710,
       "media": "movie",
-      "title": "Michael",
-      "original_title": "Michael",
+      "title": "The Mandalorian and Grogu",
+      "original_title": "The Mandalorian and Grogu",
       "year": 2026,
-      "release_date": "2026-04-23",
-      "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
-      "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
-      "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-      "vote_average": 8.6,
-      "vote_count": 4766,
+      "release_date": "2026-05-22",
+      "overview": "The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin and his young apprentice Grogu.",
+      "poster_path": "/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
+      "backdrop_path": "/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "vote_average": 7.4,
+      "vote_count": 2053,
       "original_language": "en",
       "genre_ids": [
-        10402,
+        28,
+        12,
+        878
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "JioHotstar",
+            "slug": "jiohotstar",
+            "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
+          }
+        ],
+        "rent": [],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "scary-movie-2026",
+      "tmdb_id": 1273221,
+      "media": "movie",
+      "title": "Scary Movie",
+      "original_title": "Scary Movie",
+      "year": 2026,
+      "release_date": "2026-06-03",
+      "overview": "Twenty-six years after outrunning a suspiciously familiar masked killer, the Core Four are back in the killer's crosshairs and no horror movie IP is safe.",
+      "poster_path": "/znHT8peERZRWG1ME3r0Db0EV8k8.jpg",
+      "backdrop_path": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
+      "vote_average": 6.3,
+      "vote_count": 2173,
+      "original_language": "en",
+      "genre_ids": [
+        35
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [],
+        "free": []
+      }
+    },
+    {
+      "key": "supergirl-2026",
+      "tmdb_id": 1081003,
+      "media": "movie",
+      "title": "Supergirl",
+      "original_title": "Supergirl",
+      "year": 2026,
+      "release_date": "2026-06-26",
+      "overview": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice.",
+      "poster_path": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+      "backdrop_path": "/heZQmyNvkH236ha2M3JckdUQQqb.jpg",
+      "vote_average": 6.6,
+      "vote_count": 2779,
+      "original_language": "en",
+      "genre_ids": [
+        28,
+        12,
+        878
+      ],
+      "providers": {
+        "flatrate": [
+          {
+            "name": "JioHotstar",
+            "slug": "jiohotstar",
+            "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
+          }
+        ],
+        "rent": [
+          {
+            "name": "Apple TV Store",
+            "slug": "apple-tv-store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          },
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
+        "buy": [
+          {
+            "name": "Apple TV Store",
+            "slug": "apple-tv-store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          }
+        ],
+        "free": []
+      }
+    },
+    {
+      "key": "batman-knightfall-part-1-knightfall-2026",
+      "tmdb_id": 1560520,
+      "media": "movie",
+      "title": "Batman: Knightfall Part 1: Knightfall",
+      "original_title": "Batman: Knightfall Part 1: Knightfall",
+      "year": 2026,
+      "release_date": "2026-08-25",
+      "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
+      "poster_path": "/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+      "backdrop_path": "/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+      "vote_average": 9.1,
+      "vote_count": 517,
+      "original_language": "en",
+      "genre_ids": [
+        16,
+        28,
+        12,
         18
       ],
       "providers": {
@@ -1183,211 +1412,6 @@
       }
     },
     {
-      "key": "scary-movie-2026",
-      "tmdb_id": 1273221,
-      "media": "movie",
-      "title": "Scary Movie",
-      "original_title": "Scary Movie",
-      "year": 2026,
-      "release_date": "2026-06-03",
-      "overview": "Twenty-six years after outrunning a suspiciously familiar masked killer, the Core Four are back in the killer's crosshairs and no horror movie IP is safe.",
-      "poster_path": "/znHT8peERZRWG1ME3r0Db0EV8k8.jpg",
-      "backdrop_path": "/xWBiXclrRmTggQHMRsIn84YHavs.jpg",
-      "vote_average": 6.3,
-      "vote_count": 2159,
-      "original_language": "en",
-      "genre_ids": [
-        35
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          }
-        ],
-        "rent": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-          }
-        ],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "surviving-hurricane-otis-2026",
-      "tmdb_id": 1780005,
-      "media": "movie",
-      "title": "Surviving Hurricane Otis",
-      "original_title": "Contra el huracán",
-      "year": 2026,
-      "release_date": "2026-10-23",
-      "overview": "Two estranged brothers struggle to survive Hurricane Otis in Acapulco, where their bond and courage turn adversity into hope.",
-      "poster_path": "/chZa8Jd9kSDj11bekGjwwotFPEw.jpg",
-      "backdrop_path": "/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg",
-      "vote_average": 7.4,
-      "vote_count": 144,
-      "original_language": "es",
-      "genre_ids": [
-        18
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Netflix",
-            "slug": "netflix",
-            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "masterplan-2026",
-      "tmdb_id": 1561726,
-      "media": "movie",
-      "title": "Masterplan",
-      "original_title": "Masterplan",
-      "year": 2026,
-      "release_date": "2026-10-16",
-      "overview": "When a legendary thief sets his sights on the Mona Lisa, he recruits two young strangers to help him before revealing they are long-lost siblings… and oh yes, by the way, he is their father. Thrown into a chaotic reunion they never asked for, this new family must learn to work together — and try not to kill each other — if they want any chance at pulling off the heist of the century.",
-      "poster_path": "/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
-      "backdrop_path": "/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
-      "vote_average": 6.7,
-      "vote_count": 259,
-      "original_language": "en",
-      "genre_ids": [
-        28,
-        53
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "rosebush-pruning-2026",
-      "tmdb_id": 1130948,
-      "media": "movie",
-      "title": "Rosebush Pruning",
-      "original_title": "Rosebush Pruning",
-      "year": 2026,
-      "release_date": "2026-08-21",
-      "overview": "When an American heir living in a luxurious Spanish villa decides to move in with his girlfriend, his departure triggers a family collapse as his brother uncovers the truth behind their mother's tragic death.",
-      "poster_path": "/rsHEVjzxU8cxz1sm3vboj99daNv.jpg",
-      "backdrop_path": "/vcZ3UUVmFNk90DBSrTBlTKCdbbE.jpg",
-      "vote_average": 5.6,
-      "vote_count": 78,
-      "original_language": "en",
-      "genre_ids": [
-        35,
-        18,
-        53
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "MUBI",
-            "slug": "mubi",
-            "logo": "/k7iSlvgWzZuO4zU5PcBjhABMuia.png"
-          },
-          {
-            "name": "MUBI on Prime",
-            "slug": "mubi-on-prime",
-            "logo": "/w1hl8HszsPf5aAGT0mVY0O6LYP4.png"
-          }
-        ],
-        "rent": [
-          {
-            "name": "Prime Video",
-            "slug": "prime-video",
-            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
-          }
-        ],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "the-christmas-switch-2026",
-      "tmdb_id": 1757174,
-      "media": "movie",
-      "title": "The Christmas Switch",
-      "original_title": "Bara till jul",
-      "year": 2026,
-      "release_date": "2026-11-12",
-      "overview": "Craving a change of pace, work-hard-play-hard city girl Freddie swaps lives with her homebody sister Mattie at Christmas time, only to unwrap a whole new kind of mess.",
-      "poster_path": "/9kHrUoPF2rl5Hj0QMquAy3xznXT.jpg",
-      "backdrop_path": "/tNoB9ptCmp8bzdanndxswxrOfG6.jpg",
-      "vote_average": 6.5,
-      "vote_count": 78,
-      "original_language": "sv",
-      "genre_ids": [
-        10749,
-        35
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "Netflix",
-            "slug": "netflix",
-            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
-      "key": "hoppers-2026",
-      "tmdb_id": 1327819,
-      "media": "movie",
-      "title": "Hoppers",
-      "original_title": "Hoppers",
-      "year": 2026,
-      "release_date": "2026-03-06",
-      "overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined.",
-      "poster_path": "/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
-      "backdrop_path": "/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
-      "vote_average": 8.1,
-      "vote_count": 2549,
-      "original_language": "en",
-      "genre_ids": [
-        16,
-        12,
-        35,
-        10751,
-        878
-      ],
-      "providers": {
-        "flatrate": [
-          {
-            "name": "JioHotstar",
-            "slug": "jiohotstar",
-            "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
-          }
-        ],
-        "rent": [],
-        "buy": [],
-        "free": []
-      }
-    },
-    {
       "key": "shelter-2026",
       "tmdb_id": 1290821,
       "media": "movie",
@@ -1399,7 +1423,7 @@
       "poster_path": "/cv7DeQQ7TOozPoTCBdNJIvWKhU1.jpg",
       "backdrop_path": "/nHxWyy18SvAZ8jJeemtS8k1UNjM.jpg",
       "vote_average": 7.7,
-      "vote_count": 2056,
+      "vote_count": 2071,
       "original_language": "en",
       "genre_ids": [
         28,
@@ -1431,23 +1455,21 @@
       }
     },
     {
-      "key": "animals-2026",
-      "tmdb_id": 1236045,
+      "key": "gajab-raat-2026",
+      "tmdb_id": 1453407,
       "media": "movie",
-      "title": "Animals",
-      "original_title": "Animals",
+      "title": "Gajab Raat",
+      "original_title": "ग़ज़ब रात",
       "year": 2026,
-      "release_date": "2026-10-09",
-      "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
-      "poster_path": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
-      "backdrop_path": "/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
-      "vote_average": 6.8,
-      "vote_count": 777,
-      "original_language": "en",
+      "release_date": "2026-10-23",
+      "overview": "A corrupt, troubled cop's night spirals out of control when a reluctant act of mercy toward an injured girl pulls him into a deadly web of crime.",
+      "poster_path": "/e4N7M52cBbyi24xLga8yI6yt1u1.jpg",
+      "backdrop_path": "/8I4YFWgi9IZW4VUi398A0BqLnm.jpg",
+      "vote_average": 6.1,
+      "vote_count": 23,
+      "original_language": "hi",
       "genre_ids": [
         53,
-        18,
-        28,
         80
       ],
       "providers": {
@@ -1464,193 +1486,121 @@
       }
     },
     {
-      "key": "swapped-2026",
-      "tmdb_id": 1007757,
+      "key": "pinocchio-unstrung-2026",
+      "tmdb_id": 1232569,
       "media": "movie",
-      "title": "Swapped",
-      "original_title": "Swapped",
+      "title": "Pinocchio: Unstrung",
+      "original_title": "Pinocchio: Unstrung",
       "year": 2026,
-      "release_date": "2026-05-01",
-      "overview": "A small woodland creature and a majestic bird, two natural sworn enemies of the Valley, magically trade places and set off on an adventure of a lifetime to switch back. Their journey soon uncovers a greater threat—one that could endanger not only their species, but the entire valley they call home.",
-      "poster_path": "/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg",
-      "backdrop_path": "/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
-      "vote_average": 8.8,
-      "vote_count": 2310,
+      "release_date": "2026-07-22",
+      "overview": "Influenced by a sinister Cricket and created by Geppetto, Pinocchio launches a violent crusade to carve himself into a real boy like his brother James, one piece at a time.",
+      "poster_path": "/hJNdizFlxOW89edX3Rzr6OliSFI.jpg",
+      "backdrop_path": "/7RsPdXLDNugDIlwXPVeeprNfMx.jpg",
+      "vote_average": 6.3,
+      "vote_count": 185,
       "original_language": "en",
       "genre_ids": [
-        12,
-        16,
-        10751,
-        14
+        27,
+        14,
+        9648
       ],
       "providers": {
         "flatrate": [
           {
-            "name": "Netflix",
-            "slug": "netflix",
-            "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/gMZdpavHmxFNnLpMHwVxfqeux2g.png"
+          },
+          {
+            "name": "JioHotstar",
+            "slug": "jiohotstar",
+            "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
           }
         ],
-        "rent": [],
+        "rent": [
+          {
+            "name": "Prime Video",
+            "slug": "prime-video",
+            "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
+          }
+        ],
         "buy": [],
         "free": []
       }
     },
     {
-      "key": "war-machine-2026",
-      "tmdb_id": 1265609,
+      "key": "snoopy-presents-12-days-of-snoopy-2026",
+      "tmdb_id": 1780407,
       "media": "movie",
-      "title": "War Machine",
-      "original_title": "War Machine",
+      "title": "Snoopy Presents: 12 Days of Snoopy",
+      "original_title": "Snoopy Presents: 12 Days of Snoopy",
       "year": 2026,
-      "release_date": "2026-03-06",
-      "overview": "On one last grueling mission during Army Ranger training, a combat engineer must lead his unit in a fight against a giant otherworldly killing machine.",
-      "poster_path": "/rFhKkXhk7ClU03jQ5rHIApJDwev.jpg",
-      "backdrop_path": "/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
-      "vote_average": 7.5,
-      "vote_count": 2755,
-      "original_language": "en",
-      "genre_ids": [
-        28,
-        878,
-        53
-      ]
-    },
-    {
-      "key": "batman-knightfall-part-1-knightfall-2026",
-      "tmdb_id": 1560520,
-      "media": "movie",
-      "title": "Batman: Knightfall Part 1: Knightfall",
-      "original_title": "Batman: Knightfall Part 1: Knightfall",
-      "year": 2026,
-      "release_date": "2026-08-25",
-      "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
-      "poster_path": "/360qdtu2hLnqMu8SVHMywn420w1.jpg",
-      "backdrop_path": "/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-      "vote_average": 9.1,
-      "vote_count": 512,
+      "release_date": "2026-11-13",
+      "overview": "Eager to get off Santa's naughty list, Snoopy goes all out to be the nicest beagle in town.",
+      "poster_path": "/9wZAvvAZgwp2Lxbhjkp9N6HHJBm.jpg",
+      "backdrop_path": "/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
+      "vote_average": 7.9,
+      "vote_count": 36,
       "original_language": "en",
       "genre_ids": [
         16,
-        28,
-        12,
-        18
+        10751
       ]
     },
     {
-      "key": "the-mandalorian-and-grogu-2026",
-      "tmdb_id": 1228710,
+      "key": "in-the-grey-2026",
+      "tmdb_id": 1122573,
       "media": "movie",
-      "title": "The Mandalorian and Grogu",
-      "original_title": "The Mandalorian and Grogu",
+      "title": "In the Grey",
+      "original_title": "In the Grey",
       "year": 2026,
-      "release_date": "2026-05-22",
-      "overview": "The evil Empire has fallen, and Imperial warlords remain scattered throughout the galaxy. As the fledgling New Republic works to protect everything the Rebellion fought for, they have enlisted the help of legendary Mandalorian bounty hunter Din Djarin and his young apprentice Grogu.",
-      "poster_path": "/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
-      "backdrop_path": "/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "vote_average": 7.4,
-      "vote_count": 2026,
+      "release_date": "2026-05-13",
+      "overview": "A covert team of elite operatives are living in the shadows. When a ruthless despot steals a billion-dollar fortune, they're sent to take it back—an impossible heist that erupts into a deadly game of strategy, deception and survival.",
+      "poster_path": "/dQgIcW6Th08kMRf2HBoYWoFE6OD.jpg",
+      "backdrop_path": "/qcIKxhqGMIj8uujsSoSMZWr8QqU.jpg",
+      "vote_average": 7.5,
+      "vote_count": 1252,
       "original_language": "en",
       "genre_ids": [
         28,
-        12,
-        878
+        80
       ]
     },
     {
-      "key": "the-death-of-robin-hood-2026",
-      "tmdb_id": 1284465,
+      "key": "evil-dead-burn-2026",
+      "tmdb_id": 1212763,
       "media": "movie",
-      "title": "The Death of Robin Hood",
-      "original_title": "The Death of Robin Hood",
+      "title": "Evil Dead Burn",
+      "original_title": "Evil Dead Burn",
       "year": 2026,
-      "release_date": "2026-07-03",
-      "overview": "Grappling with his past after a life of crime and murder, Robin Hood finds himself gravely injured after a battle he thought would be his last. In the hands of a mysterious woman, he is offered a chance at salvation.",
-      "poster_path": "/13MmRwmG5NmaMfU8qNrtgGXisiD.jpg",
-      "backdrop_path": "/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
+      "release_date": "2026-07-10",
+      "overview": "After her husband's abrupt death, Alice seeks solace with his remaining family — descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death.",
+      "poster_path": "/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
+      "backdrop_path": "/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+      "vote_average": 7.5,
+      "vote_count": 1994,
+      "original_language": "en",
+      "genre_ids": [
+        27
+      ]
+    },
+    {
+      "key": "masterplan-2026",
+      "tmdb_id": 1561726,
+      "media": "movie",
+      "title": "Masterplan",
+      "original_title": "Masterplan",
+      "year": 2026,
+      "release_date": "2026-10-16",
+      "overview": "When a legendary thief sets his sights on the Mona Lisa, he recruits two young strangers to help him before revealing they are long-lost siblings… and oh yes, by the way, he is their father. Thrown into a chaotic reunion they never asked for, this new family must learn to work together — and try not to kill each other — if they want any chance at pulling off the heist of the century.",
+      "poster_path": "/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
+      "backdrop_path": "/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
       "vote_average": 6.7,
-      "vote_count": 639,
+      "vote_count": 267,
       "original_language": "en",
       "genre_ids": [
-        12,
-        18,
-        28
-      ]
-    },
-    {
-      "key": "the-last-sunrise-2026",
-      "tmdb_id": 1516698,
-      "media": "movie",
-      "title": "The Last Sunrise",
-      "original_title": "The Last Sunrise",
-      "year": 2026,
-      "release_date": "2026-08-26",
-      "overview": "Ry, a college student with a chronic illness, escapes to Mallorca for the summer with her mother, where she unexpectedly falls for a local and begins to embrace living in the moment. But as her condition worsens and long-hidden family secrets come to light, everything she has found before summer's end is threatened.",
-      "poster_path": "/3PWJqDfygN0YNNjWsDUOXclCp3h.jpg",
-      "backdrop_path": "/zFCWfU2ViMIm38G1W8UsnSpqmWn.jpg",
-      "vote_average": 6.9,
-      "vote_count": 248,
-      "original_language": "en",
-      "genre_ids": [
-        10749,
-        18
-      ]
-    },
-    {
-      "key": "the-love-hypothesis-2026",
-      "tmdb_id": 1032863,
-      "media": "movie",
-      "title": "The Love Hypothesis",
-      "original_title": "The Love Hypothesis",
-      "year": 2026,
-      "release_date": "2026-09-23",
-      "overview": "Olive Smith, a biology PhD candidate, and Dr. Adam Carlsen, a hotshot professor and well-known tyrant, enter into a fake relationship, seeing each of their carefully calculated theories on love get thrown into chaos.",
-      "poster_path": "/vfZxVHextAGC70zrNhS8lsROqP1.jpg",
-      "backdrop_path": "/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
-      "vote_average": 7.9,
-      "vote_count": 760,
-      "original_language": "en",
-      "genre_ids": [
-        10749,
-        35
-      ]
-    },
-    {
-      "key": "love-of-your-life-2026",
-      "tmdb_id": 1381078,
-      "media": "movie",
-      "title": "Love of Your Life",
-      "original_title": "Love of Your Life",
-      "year": 2026,
-      "release_date": "2026-10-07",
-      "overview": "After a chance encounter sparks a sweeping romance, Maya's future is suddenly upended, sending her on an unexpected journey to love and live again.",
-      "poster_path": "/dL3Tcv4FU2K85bgnGRBgLjFSrLr.jpg",
-      "backdrop_path": "/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
-      "vote_average": 6.7,
-      "vote_count": 251,
-      "original_language": "en",
-      "genre_ids": [
-        10749,
-        18
-      ]
-    },
-    {
-      "key": "the-devil-wears-prada-2-2026",
-      "tmdb_id": 1314481,
-      "media": "movie",
-      "title": "The Devil Wears Prada 2",
-      "original_title": "The Devil Wears Prada 2",
-      "year": 2026,
-      "release_date": "2026-05-01",
-      "overview": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival.",
-      "poster_path": "/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
-      "backdrop_path": "/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
-      "vote_average": 7,
-      "vote_count": 2580,
-      "original_language": "en",
-      "genre_ids": [
-        35,
-        18
+        28,
+        53
       ]
     },
     {
@@ -1665,7 +1615,7 @@
       "poster_path": "/z2tqCJLsw6uEJ8nJV8BsQXGa3dr.jpg",
       "backdrop_path": "/cLFbDVfhllIMybpo2fkGNzehiQG.jpg",
       "vote_average": 6.4,
-      "vote_count": 1672,
+      "vote_count": 1681,
       "original_language": "en",
       "genre_ids": [
         12,
@@ -1685,7 +1635,7 @@
       "poster_path": "/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
       "backdrop_path": "/5MUMB3aPEPEQPCIAaygXFUTWE9Y.jpg",
       "vote_average": 7.1,
-      "vote_count": 2371,
+      "vote_count": 2390,
       "original_language": "en",
       "genre_ids": [
         28,
@@ -1694,181 +1644,22 @@
       ]
     },
     {
-      "key": "ghost-in-the-cell-2026",
-      "tmdb_id": 1393326,
+      "key": "the-devil-wears-prada-2-2026",
+      "tmdb_id": 1314481,
       "media": "movie",
-      "title": "Ghost in the Cell",
-      "original_title": "Ghost in the Cell",
+      "title": "The Devil Wears Prada 2",
+      "original_title": "The Devil Wears Prada 2",
       "year": 2026,
-      "release_date": "2026-04-16",
-      "overview": "In a notorious prison, an invisible force begins killing inmates brutally, compelling enemy gangs and corrupt guards to work together as they try to survive the mounting bloodshed.",
-      "poster_path": "/zxcMdx0w5Zmg8yZuuiS7CJ8vOea.jpg",
-      "backdrop_path": "/tK3QdOOrX4qEkmSlvrmc8cK7iOU.jpg",
-      "vote_average": 6.8,
-      "vote_count": 120,
-      "original_language": "id",
-      "genre_ids": [
-        27,
-        35
-      ]
-    },
-    {
-      "key": "the-punisher-one-last-kill-2026",
-      "tmdb_id": 1439930,
-      "media": "movie",
-      "title": "The Punisher: One Last Kill",
-      "original_title": "The Punisher: One Last Kill",
-      "year": 2026,
-      "release_date": "2026-05-13",
-      "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
-      "poster_path": "/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
-      "backdrop_path": "/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
-      "vote_average": 8.2,
-      "vote_count": 2429,
+      "release_date": "2026-05-01",
+      "overview": "Andy Sachs returns to Runway as Miranda Priestly navigates a new media landscape and Runway's position within. The duo reconnect with former assistant Emily Charlton, now the head of a luxury brand that possesses funding which could ensure Runway's survival.",
+      "poster_path": "/fCAURTUx3YfsJ8k9I0UamjSILiR.jpg",
+      "backdrop_path": "/dRoFlUbH1l51ACmx5oPCI3jfvZq.jpg",
+      "vote_average": 7,
+      "vote_count": 2603,
       "original_language": "en",
       "genre_ids": [
-        28,
-        18,
-        80
-      ]
-    },
-    {
-      "key": "motor-city-2026",
-      "tmdb_id": 87513,
-      "media": "movie",
-      "title": "Motor City",
-      "original_title": "Motor City",
-      "year": 2026,
-      "release_date": "2026-07-23",
-      "overview": "In 1970s Detroit, John Miller falls for a local gangster's girl and lands in prison for a crime he didn't commit. With his life ruined, Miller plots revenge against the man who took his girl away.",
-      "poster_path": "/rKws4iqKhrzWHVLHnwtMnCpEHhF.jpg",
-      "backdrop_path": "/l7asYmqOad01F2u0oCMM8nQjoEP.jpg",
-      "vote_average": 6.3,
-      "vote_count": 177,
-      "original_language": "en",
-      "genre_ids": [
-        28,
-        53,
-        80,
-        18
-      ]
-    },
-    {
-      "key": "legend-of-the-white-dragon-2026",
-      "tmdb_id": 843352,
-      "media": "movie",
-      "title": "Legend of the White Dragon",
-      "original_title": "Legend of the White Dragon",
-      "year": 2026,
-      "release_date": "2026-08-28",
-      "overview": "Forced to hide in the shadows, fugitive hero Erik Reed must clear his name to reunite with his family. Standing in his way is a mysterious villain obsessed with destroying the White Dragon for good.",
-      "poster_path": "/k0L5ZQP4PjdNziVGvcOeaihXyCc.jpg",
-      "backdrop_path": "/iBfpVJCn2nKSkuWjv1Wp4GTiqoG.jpg",
-      "vote_average": 6.7,
-      "vote_count": 90,
-      "original_language": "en",
-      "genre_ids": [
-        28,
-        14,
-        878
-      ]
-    },
-    {
-      "key": "evil-dead-burn-2026",
-      "tmdb_id": 1212763,
-      "media": "movie",
-      "title": "Evil Dead Burn",
-      "original_title": "Evil Dead Burn",
-      "year": 2026,
-      "release_date": "2026-07-10",
-      "overview": "After her husband's abrupt death, Alice seeks solace with his remaining family — descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death.",
-      "poster_path": "/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
-      "backdrop_path": "/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
-      "vote_average": 7.5,
-      "vote_count": 1976,
-      "original_language": "en",
-      "genre_ids": [
-        27
-      ]
-    },
-    {
-      "key": "brawlers-2026",
-      "tmdb_id": 1418709,
-      "media": "movie",
-      "title": "Brawlers",
-      "original_title": "Bagarre",
-      "year": 2026,
-      "release_date": "2026-04-15",
-      "overview": "Naïm is a sweetheart in everyday life but a beast when it comes to fighting. To afford treatment for his aging dog, he's forced to join \"Hello Brawl\", a service of street fighters resolving conflicts with punches.",
-      "poster_path": "/lQRKadGZSBUjkFfjF7kDV047MUN.jpg",
-      "backdrop_path": "/dVIm10SWH9drCmKO95ofv2BMVgD.jpg",
-      "vote_average": 6.3,
-      "vote_count": 57,
-      "original_language": "fr",
-      "genre_ids": [
-        28,
-        12,
-        35
-      ]
-    },
-    {
-      "key": "the-gospel-of-christmas-2026",
-      "tmdb_id": 1559980,
-      "media": "movie",
-      "title": "The Gospel of Christmas",
-      "original_title": "The Gospel of Christmas",
-      "year": 2026,
-      "release_date": "2026-11-11",
-      "overview": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas.",
-      "poster_path": "/ihbN6lNDXKe6w9xE6IBFMVF2Rkr.jpg",
-      "backdrop_path": "/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-      "vote_average": 6.9,
-      "vote_count": 27,
-      "original_language": "en",
-      "genre_ids": [
-        10402,
-        10751,
-        18
-      ]
-    },
-    {
-      "key": "mortal-kombat-ii-2026",
-      "tmdb_id": 931285,
-      "media": "movie",
-      "title": "Mortal Kombat II",
-      "original_title": "Mortal Kombat II",
-      "year": 2026,
-      "release_date": "2026-05-15",
-      "overview": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders.",
-      "poster_path": "/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
-      "backdrop_path": "/4EAAwpylq313qrDqpCxulUrXBNF.jpg",
-      "vote_average": 7.7,
-      "vote_count": 2808,
-      "original_language": "en",
-      "genre_ids": [
-        28,
-        14,
-        12
-      ]
-    },
-    {
-      "key": "goat-2026",
-      "tmdb_id": 1297842,
-      "media": "movie",
-      "title": "GOAT",
-      "original_title": "GOAT",
-      "year": 2026,
-      "release_date": "2026-02-20",
-      "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
-      "poster_path": "/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
-      "backdrop_path": "/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
-      "vote_average": 8,
-      "vote_count": 1169,
-      "original_language": "en",
-      "genre_ids": [
-        16,
         35,
-        10751
+        18
       ]
     },
     {
@@ -1883,321 +1674,256 @@
       "poster_path": "/alpf5v4UqSFawPmG9RX03Or4BDk.jpg",
       "backdrop_path": "/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
       "vote_average": 8.7,
-      "vote_count": 1001,
+      "vote_count": 1005,
       "original_language": "es",
       "genre_ids": [
         80,
         28,
         53
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
-      "key": "the-further-mis-adventures-of-cliff-booth-2026",
-      "tmdb_id": 1457866,
+      "key": "war-machine-2026",
+      "tmdb_id": 1265609,
       "media": "movie",
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "title": "War Machine",
+      "original_title": "War Machine",
       "year": 2026,
-      "release_date": "2026-11-25",
-      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "backdrop_path": "/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
-      "vote_average": null,
-      "vote_count": 0,
+      "release_date": "2026-03-06",
+      "overview": "On one last grueling mission during Army Ranger training, a combat engineer must lead his unit in a fight against a giant otherworldly killing machine.",
+      "poster_path": "/rFhKkXhk7ClU03jQ5rHIApJDwev.jpg",
+      "backdrop_path": "/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
+      "vote_average": 7.5,
+      "vote_count": 2775,
       "original_language": "en",
       "genre_ids": [
-        35,
-        18,
+        28,
+        878,
         53
       ]
     },
     {
-      "key": "hail-mary-2026",
-      "tmdb_id": 1704200,
+      "key": "mortal-kombat-ii-2026",
+      "tmdb_id": 931285,
       "media": "movie",
-      "title": "Hail Mary",
-      "original_title": "ഹൈൽ മേരി",
+      "title": "Mortal Kombat II",
+      "original_title": "Mortal Kombat II",
       "year": 2026,
-      "release_date": "2026-11-26",
-      "overview": "Hail Mary is a Malayalam drama-thriller following Madhu, an ordinary school bus driver in Kochi who is on the verge of starting a new life with Annie and her daughter, Hanna, until a resurfaced incident from the past shatters their peace. Set against the backdrop of everyday life in Kochi, their quiet hope for a fresh beginning is upended when the Kerala Police reopen a 23-year-old missing girl case. As buried secrets and old suspicions come to light, Madhu is pulled into an unexpected web of scrutiny, forcing him to protect the fragile new family he is trying to build while confronting the shadows of his past.",
-      "poster_path": "/3AwDx1ltLo7ueIe625XyfBeVuu1.jpg",
-      "backdrop_path": "/79U66ITUw5N0mbJ6v7s1BntJsv5.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ml",
+      "release_date": "2026-05-15",
+      "overview": "The fan favorite champions—now joined by Johnny Cage himself—are pitted against one another in the ultimate, no-holds barred, gory battle to defeat the dark rule of Shao Kahn that threatens the very existence of the Earthrealm and its defenders.",
+      "poster_path": "/hwRdDFIhaEmpRgoki805YvyyjZf.jpg",
+      "backdrop_path": "/4EAAwpylq313qrDqpCxulUrXBNF.jpg",
+      "vote_average": 7.7,
+      "vote_count": 2827,
+      "original_language": "en",
       "genre_ids": [
+        28,
+        14,
+        12
+      ]
+    },
+    {
+      "key": "the-punisher-one-last-kill-2026",
+      "tmdb_id": 1439930,
+      "media": "movie",
+      "title": "The Punisher: One Last Kill",
+      "original_title": "The Punisher: One Last Kill",
+      "year": 2026,
+      "release_date": "2026-05-13",
+      "overview": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
+      "poster_path": "/qQclTgLMDvGBuUBFGHRipxkEwWR.jpg",
+      "backdrop_path": "/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
+      "vote_average": 8.2,
+      "vote_count": 2443,
+      "original_language": "en",
+      "genre_ids": [
+        28,
         18,
+        80
+      ]
+    },
+    {
+      "key": "the-wrecking-crew-2026",
+      "tmdb_id": 1168190,
+      "media": "movie",
+      "title": "The Wrecking Crew",
+      "original_title": "The Wrecking Crew",
+      "year": 2026,
+      "release_date": "2026-01-28",
+      "overview": "Estranged half-brothers Jonny and James reunite after their father's mysterious death. As they search for the truth, buried secrets reveal a conspiracy threatening to tear their family apart.",
+      "poster_path": "/gbVwHl4YPSq6BcC92TQpe7qUTh6.jpg",
+      "backdrop_path": "/cz4vLJrmaV1zJlRYbxqtvLzeLWB.jpg",
+      "vote_average": 7.1,
+      "vote_count": 1371,
+      "original_language": "en",
+      "genre_ids": [
+        28,
+        35,
         80,
         9648
       ]
     },
     {
-      "key": "you-can-see-everything-2026",
-      "tmdb_id": 1765072,
+      "key": "unabomber-2026",
+      "tmdb_id": 1492640,
       "media": "movie",
-      "title": "You Can See Everything",
-      "original_title": "You Can See Everything",
+      "title": "UNABOMBER",
+      "original_title": "UNABOMBER",
       "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster_path": "/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
-      "backdrop_path": "/rrbbzCyS45yooXpUGJatfptlHYI.jpg",
-      "vote_average": 8.8,
-      "vote_count": 155,
+      "release_date": "2026-09-25",
+      "overview": "Follow Ted Kaczynski's transformation from Harvard prodigy into the infamous Unabomber. Subjected to controversial psychological experiments by Professor Henry Murray, Kaczynski's troubled past resurfaces decades later when his manhunt, led by FBI agent Joanne Miller, brings to light the chilling consequences of ambition and isolation.",
+      "poster_path": "/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
+      "backdrop_path": "/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
+      "vote_average": 6.6,
+      "vote_count": 627,
       "original_language": "en",
       "genre_ids": [
-        99
-      ]
-    },
-    {
-      "key": "paper-tiger-2026",
-      "tmdb_id": 1381273,
-      "media": "movie",
-      "title": "Paper Tiger",
-      "original_title": "Paper Tiger",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-      "poster_path": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "backdrop_path": "/wg4Qr8ppCXDgCEgupW9lNsUijF7.jpg",
-      "vote_average": 8,
-      "vote_count": 2,
-      "original_language": "en",
-      "genre_ids": [
-        80,
+        53,
         18,
-        53
+        80
       ]
     },
     {
-      "key": "yeh-prem-mol-liya-2026",
-      "tmdb_id": 1209723,
+      "key": "the-death-of-robin-hood-2026",
+      "tmdb_id": 1284465,
       "media": "movie",
-      "title": "Yeh Prem Mol Liya",
-      "original_title": "ये प्रेम मोल लिया",
+      "title": "The Death of Robin Hood",
+      "original_title": "The Death of Robin Hood",
       "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "A heartfelt romantic family drama about two best friends whose close bond slowly turns into love. But one lie creates misunderstandings and conflicts, putting their relationship and family bonds to the test. The story explores love, sacrifice, understanding and the importance of family.",
-      "poster_path": "/kUxkvh6GMZL4AHNgNDty68yTnwQ.jpg",
-      "backdrop_path": "/ixHRFxlPRqCvCJ5gk0aScUAEfrx.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "hi",
+      "release_date": "2026-07-03",
+      "overview": "Grappling with his past after a life of crime and murder, Robin Hood finds himself gravely injured after a battle he thought would be his last. In the hands of a mysterious woman, he is offered a chance at salvation.",
+      "poster_path": "/13MmRwmG5NmaMfU8qNrtgGXisiD.jpg",
+      "backdrop_path": "/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
+      "vote_average": 6.7,
+      "vote_count": 654,
+      "original_language": "en",
       "genre_ids": [
-        10749,
-        10751,
-        18
-      ]
-    },
-    {
-      "key": "pei-pidichirukku-2026",
-      "tmdb_id": 1827989,
-      "media": "movie",
-      "title": "Pei Pidichirukku",
-      "original_title": "Pei Pidichirukku",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "An irresponsible businessman gets trapped in a dangerous deal with a rival company, triggering a series of mysterious and life-threatening events. As he seeks answers, he discovers that his deceased wife's spirit is behind his troubles, while his daughter's spirit has been protecting him. Caught between two spirits, he must fight to save his life and protect innocent children from an impending danger.",
-      "poster_path": "/o1xgEsjV46PYiq1v12nvQHWFOYS.jpg",
-      "backdrop_path": "/aOkuPEZCnKN9xYyURhqj8MfpeQR.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ta",
-      "genre_ids": [
-        27
-      ]
-    },
-    {
-      "key": "cosmic-samson-2026",
-      "tmdb_id": 1179380,
-      "media": "movie",
-      "title": "Cosmic Samson",
-      "original_title": "കോസ്മിക് സാംസൺ",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "Aspiring filmmaker working as a pizza delivery guy whose ordinary life takes an extraordinary turn when mysterious forces unlock hidden superpowers within him, pulling him into a secret fantasy world and launching him on an epic, action-packed adventure beyond anything he has ever imagined.",
-      "poster_path": "/bLZt3m1itByeC8PubRkRQ3Lmqey.jpg",
-      "backdrop_path": "/z1K9UNUGVicJZC89VDEgif2f8fX.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ml",
-      "genre_ids": [
+        12,
+        18,
         28
       ]
     },
     {
-      "key": "prempaatta-2026",
-      "tmdb_id": 1555984,
+      "key": "scream-7-2026",
+      "tmdb_id": 1159559,
       "media": "movie",
-      "title": "Prempaatta",
-      "original_title": "പ്രേംപാറ്റ",
+      "title": "Scream 7",
+      "original_title": "Scream 7",
       "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "",
-      "poster_path": "/s5m2XjOhluoQzmnl5XGONS5xKDz.jpg",
-      "backdrop_path": null,
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ml",
+      "release_date": "2026-02-25",
+      "overview": "When a new Ghostface killer emerges in the quiet town where Sidney Prescott has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, Sidney must face the horrors of her past to put an end to the bloodshed once and for all.",
+      "poster_path": "/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
+      "backdrop_path": "/3eUyLEF5M0ky3h6KJsWiWzaakB8.jpg",
+      "vote_average": 6.2,
+      "vote_count": 1460,
+      "original_language": "en",
+      "genre_ids": [
+        27,
+        9648,
+        80
+      ]
+    },
+    {
+      "key": "goat-2026",
+      "tmdb_id": 1297842,
+      "media": "movie",
+      "title": "GOAT",
+      "original_title": "GOAT",
+      "year": 2026,
+      "release_date": "2026-02-20",
+      "overview": "A small goat with big dreams gets a once-in-a-lifetime shot to join the pros and play roarball, a high-intensity, co-ed, full-contact sport dominated by the fastest, fiercest animals in the world.",
+      "poster_path": "/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg",
+      "backdrop_path": "/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
+      "vote_average": 8,
+      "vote_count": 1174,
+      "original_language": "en",
+      "genre_ids": [
+        16,
+        35,
+        10751
+      ]
+    },
+    {
+      "key": "the-last-sunrise-2026",
+      "tmdb_id": 1516698,
+      "media": "movie",
+      "title": "The Last Sunrise",
+      "original_title": "The Last Sunrise",
+      "year": 2026,
+      "release_date": "2026-08-26",
+      "overview": "Ry, a college student with a chronic illness, escapes to Mallorca for the summer with her mother, where she unexpectedly falls for a local and begins to embrace living in the moment. But as her condition worsens and long-hidden family secrets come to light, everything she has found before summer's end is threatened.",
+      "poster_path": "/3PWJqDfygN0YNNjWsDUOXclCp3h.jpg",
+      "backdrop_path": "/zFCWfU2ViMIm38G1W8UsnSpqmWn.jpg",
+      "vote_average": 6.9,
+      "vote_count": 251,
+      "original_language": "en",
+      "genre_ids": [
+        10749,
+        18
+      ]
+    },
+    {
+      "key": "animals-2026",
+      "tmdb_id": 1236045,
+      "media": "movie",
+      "title": "Animals",
+      "original_title": "Animals",
+      "year": 2026,
+      "release_date": "2026-10-09",
+      "overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day.",
+      "poster_path": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
+      "backdrop_path": "/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
+      "vote_average": 6.8,
+      "vote_count": 796,
+      "original_language": "en",
+      "genre_ids": [
+        53,
+        18,
+        28,
+        80
+      ]
+    },
+    {
+      "key": "the-love-hypothesis-2026",
+      "tmdb_id": 1032863,
+      "media": "movie",
+      "title": "The Love Hypothesis",
+      "original_title": "The Love Hypothesis",
+      "year": 2026,
+      "release_date": "2026-09-23",
+      "overview": "Olive Smith, a biology PhD candidate, and Dr. Adam Carlsen, a hotshot professor and well-known tyrant, enter into a fake relationship, seeing each of their carefully calculated theories on love get thrown into chaos.",
+      "poster_path": "/vfZxVHextAGC70zrNhS8lsROqP1.jpg",
+      "backdrop_path": "/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
+      "vote_average": 7.8,
+      "vote_count": 775,
+      "original_language": "en",
       "genre_ids": [
         10749,
         35
       ]
     },
     {
-      "key": "gunmaaster-g9-2026",
-      "tmdb_id": 1510775,
+      "key": "ice-cream-man-2026",
+      "tmdb_id": 1477712,
       "media": "movie",
-      "title": "Gunmaaster G9",
-      "original_title": "Gunmaaster G9",
+      "title": "Ice Cream Man",
+      "original_title": "Ice Cream Man",
       "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "A man in love takes extreme measures to be with the woman he desires, facing off against a dangerous adversary.",
-      "poster_path": "/vDYF2q48AIvBRpFiqKj6lKyM0p6.jpg",
-      "backdrop_path": "/l2mK4l8DI57CMAXlERKiaJE3v0y.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "hi",
+      "release_date": "2026-08-03",
+      "overview": "An idyllic summer town descends into madness when an ice cream man serves kids sweet delights with horrifying results.",
+      "poster_path": "/w2dr5aFRtRB1ojcHbCEPlfTXkbf.jpg",
+      "backdrop_path": "/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+      "vote_average": 5.3,
+      "vote_count": 368,
+      "original_language": "en",
       "genre_ids": [
-        28,
-        10749
-      ]
-    },
-    {
-      "key": "delivery-boy-2026",
-      "tmdb_id": 1728047,
-      "media": "movie",
-      "title": "Delivery Boy",
-      "original_title": "டெலிவரி பாய்",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever.",
-      "poster_path": "/5JykVg5yWm5QiFyeEBq3diDmI5.jpg",
-      "backdrop_path": "/simwM18UKG0DSZXvzdKYM6ihUch.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ta",
-      "genre_ids": [
-        28,
-        18
-      ]
-    },
-    {
-      "key": "niram-2026",
-      "tmdb_id": 1553480,
-      "media": "movie",
-      "title": "Niram",
-      "original_title": "நிறம்",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "",
-      "poster_path": "/fFZwdY8GDMhJGfuszV5rJv5bW9B.jpg",
-      "backdrop_path": null,
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ta",
-      "genre_ids": [
-        53,
-        18
-      ]
-    },
-    {
-      "key": "haindava-2026",
-      "tmdb_id": 1417808,
-      "media": "movie",
-      "title": "Haindava",
-      "original_title": "హైనదవ",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "",
-      "poster_path": "/nRVVQJVcwcsjiiOdnV9n63Aafkh.jpg",
-      "backdrop_path": "/v1rEI5dG3tuywuOZfNRKMmgB9kC.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "te",
-      "genre_ids": [
-        14,
-        28
-      ]
-    },
-    {
-      "key": "bhogi-2026",
-      "tmdb_id": 1450342,
-      "media": "movie",
-      "title": "Bhogi",
-      "original_title": "భోగి",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "",
-      "poster_path": "/iZohKbCpE79UcpfaieWzyk5Uu08.jpg",
-      "backdrop_path": null,
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "te",
-      "genre_ids": [
-        28,
-        18
-      ]
-    },
-    {
-      "key": "minnum-oar-iravu-2026",
-      "tmdb_id": 1830763,
-      "media": "movie",
-      "title": "Minnum Oar Iravu",
-      "original_title": "மின்னும் ஓர் இரவு",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "Over a single night, five friends Kathir, Gilbert, Velu, Govind and Murugan stumble upon a wrecked car containing two dead bodies and a box of gold. Driven by greed, they hide the gold, split it among themselves, and go their separate ways.  But their decision triggers a deadly chain of events. Velu is murdered while trying to sell his share, followed by Gilbert. Kathir soon realizes that someone is hunting them down, one by one and the killer knows far more about them than he should.  Trapped in a race against time, Kathir must uncover the killer, protect the remaining friend, and survive until dawn. As the night closes in, he must confront not only a ruthless killer, but the consequences of their greed.",
-      "poster_path": "/reTie1BWqyIfsbwLlYpsD51BLoc.jpg",
-      "backdrop_path": "/yd5m9w5TPLb8BCWK9hbj3QBz4xy.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ta",
-      "genre_ids": [
-        80,
-        9648,
+        27,
+        35,
         53
       ]
-    },
-    {
-      "key": "signal-at-11-30-2026",
-      "tmdb_id": 1634545,
-      "media": "movie",
-      "title": "Signal at 11:30",
-      "original_title": "Signal at 11:30",
-      "year": 2026,
-      "release_date": "2026-11-27",
-      "overview": "A late night commute turns into a nightmare when a sudden road encounter triggers pure chaos. Santhosh Prathap and Bhavya Trikha race across dark city streets to escape deadly pursuers in the dark shadows before dawn breaks.",
-      "poster_path": "/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
-      "backdrop_path": null,
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ta",
-      "genre_ids": [
-        9648,
-        53
-      ]
-    },
-    {
-      "key": "sri-sri-2026",
-      "tmdb_id": 1516102,
-      "media": "movie",
-      "title": "Sri Sri",
-      "original_title": "Sri Sri",
-      "year": 2026,
-      "release_date": "2026-12-03",
-      "overview": "He loved a girl with no past and gave her a future... Now destiny returns to take her back, steeped in a forgotten life, buried memories and claims he cannot disprove.",
-      "poster_path": "/mAwIUXILTox6pngGSmtblN5X16a.jpg",
-      "backdrop_path": "/yp9HDSeZlp2TbwRUju8ZhX0ERH1.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "te",
-      "genre_ids": [
-        10749
-      ]
-    },
+    }
+  ],
+  "upcoming": [
     {
       "key": "mayan-chapter-1-2026",
       "tmdb_id": 1654912,
@@ -2225,7 +1951,7 @@
       "original_title": "मातृभूमि",
       "year": 2026,
       "release_date": "2026-12-04",
-      "overview": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on June 15, 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers",
+      "overview": "Based on the events that took place between the Indian and Chinese troops at the Galwan region on 15 June 2020 when 200 Indian soldiers bravely defended their territory against a force of 1200 Chinese Liberation Army soldiers",
       "poster_path": "/si4RdbdCGZSy39N2EzN8dabszim.jpg",
       "backdrop_path": "/p1VCtvROMZ0g60UqMeTY2e7MTUX.jpg",
       "vote_average": null,
@@ -2238,21 +1964,43 @@
       ]
     },
     {
-      "key": "bokshi-2026",
-      "tmdb_id": 718833,
+      "key": "vrushakarma-2026",
+      "tmdb_id": 1395627,
       "media": "movie",
-      "title": "Bokshi",
-      "original_title": "बोक्सी",
+      "title": "Vrushakarma",
+      "original_title": "వృషకర్మ",
       "year": 2026,
       "release_date": "2026-12-04",
-      "overview": "Anahita, traumatised by the brutal disappearance of her mother, finds comfort in Shalini, her history teacher. On an unconventional school excursion to a mysterious prehistoric site, she confronts her terrifying destiny.",
-      "poster_path": "/iHYu4aCDIjnt6aa5WmKZvmDPJvh.jpg",
-      "backdrop_path": "/x7WIdVKmWpablnx6TJcrUprosAK.jpg",
+      "overview": "In a desperate quest to decode ancient cave carvings, a treasure hunter hungry for untold riches, an obsessed archaeologist, and a devoted history student race against time to unravel a prophecy tied to royal lineage and the impending apocalypse, confronting the forces of destiny and evil along the way.",
+      "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
+      "backdrop_path": "/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
       "vote_average": null,
       "vote_count": 0,
-      "original_language": "hi",
+      "original_language": "te",
       "genre_ids": [
-        27,
+        14,
+        53,
+        9648,
+        18
+      ]
+    },
+    {
+      "key": "train-2026",
+      "tmdb_id": 1213227,
+      "media": "movie",
+      "title": "Train",
+      "original_title": "ட்ரெயின்",
+      "year": 2026,
+      "release_date": "2026-12-04",
+      "overview": "A routine train journey takes a terrifying turn when unexpected events plunge passengers into a dangerous situation.",
+      "poster_path": "/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
+      "backdrop_path": "/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "ta",
+      "genre_ids": [
+        28,
+        53,
         18
       ]
     },
@@ -2264,7 +2012,7 @@
       "original_title": "ஹலோ காதல்",
       "year": 2026,
       "release_date": "2026-12-04",
-      "overview": "",
+      "overview": "Three strangers Jayanthan, Veena, and Shruthi cross paths in unexpected ways, setting  off a heartwarming journey filled with laughter, emotions, and surprising connections. As their  lives intertwine, they discover the beauty of human relationships and the power of  understanding, leading to a fresh perspective on life, love, and the bonds that bring people  together.",
       "poster_path": "/ufqNEYT11OwcQDwS4FvM5zZruCm.jpg",
       "backdrop_path": null,
       "vote_average": null,
@@ -2295,62 +2043,21 @@
       ]
     },
     {
-      "key": "train-2026",
-      "tmdb_id": 1213227,
+      "key": "bokshi-2026",
+      "tmdb_id": 718833,
       "media": "movie",
-      "title": "Train",
-      "original_title": "ட்ரெயின்",
+      "title": "Bokshi",
+      "original_title": "बोक्सी",
       "year": 2026,
       "release_date": "2026-12-04",
-      "overview": "",
-      "poster_path": "/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
-      "backdrop_path": "/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
+      "overview": "Anahita, traumatised by the brutal disappearance of her mother, finds comfort in Shalini, her history teacher. On an unconventional school excursion to a mysterious prehistoric site, she confronts her terrifying destiny.",
+      "poster_path": "/iHYu4aCDIjnt6aa5WmKZvmDPJvh.jpg",
+      "backdrop_path": "/x7WIdVKmWpablnx6TJcrUprosAK.jpg",
       "vote_average": null,
       "vote_count": 0,
-      "original_language": "ta",
+      "original_language": "hi",
       "genre_ids": [
-        53,
-        18
-      ]
-    },
-    {
-      "key": "vrushakarma-2026",
-      "tmdb_id": 1395627,
-      "media": "movie",
-      "title": "Vrushakarma",
-      "original_title": "వృషకర్మ",
-      "year": 2026,
-      "release_date": "2026-12-04",
-      "overview": "",
-      "poster_path": "/amNYQ0qy5NNn29ZRXdy9RdwIp1G.jpg",
-      "backdrop_path": "/q5GrH7opo6RBVGsJTiIwmFrMxRb.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "te",
-      "genre_ids": [
-        14,
-        53,
-        9648,
-        18
-      ]
-    },
-    {
-      "key": "makkal-kaavalan-2026",
-      "tmdb_id": 1503283,
-      "media": "movie",
-      "title": "Makkal Kaavalan",
-      "original_title": "மக்கள் காவலன்",
-      "year": 2026,
-      "release_date": "2026-12-04",
-      "overview": "",
-      "poster_path": "/jJfKOTpZEquF6Z8ETwGMnAdUoug.jpg",
-      "backdrop_path": null,
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ta",
-      "genre_ids": [
-        28,
-        80,
+        27,
         18
       ]
     },
@@ -2370,43 +2077,6 @@
       "original_language": "te",
       "genre_ids": [
         10749,
-        18
-      ]
-    },
-    {
-      "key": "legacy-2026",
-      "tmdb_id": 1436202,
-      "media": "movie",
-      "title": "Legacy",
-      "original_title": "లెగసీ",
-      "year": 2026,
-      "release_date": "2026-12-04",
-      "overview": "",
-      "poster_path": "/bVUkNQQrfaeTZPuxJzcY6qxzIiS.jpg",
-      "backdrop_path": "/yYbiTAjzb1jsfj6GQcv3lZpSePp.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "te",
-      "genre_ids": [
-        28,
-        18
-      ]
-    },
-    {
-      "key": "padayaatra-2026",
-      "tmdb_id": 1569041,
-      "media": "movie",
-      "title": "Padayaatra",
-      "original_title": "പദയാത്ര",
-      "year": 2026,
-      "release_date": "2026-12-04",
-      "overview": "",
-      "poster_path": "/iYHKS5AgfzAulkFWEPraUO7pkbr.jpg",
-      "backdrop_path": "/oZF81cFqfmJ9BmssRlKGYuDtvHk.jpg",
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "ml",
-      "genre_ids": [
         18
       ]
     },
@@ -2438,7 +2108,7 @@
       "original_title": "മെനി മെനി ഹാപ്പി റിട്ടേൺസ്",
       "year": 2026,
       "release_date": "2026-12-04",
-      "overview": "",
+      "overview": "A group of close-knit childhood friends reunite in their picturesque hometown for an elaborate, week-long wedding celebration. As old sparks fly and long-buried secrets surface, the joyful occasion quickly turns chaotic, forcing the friends to confront unresolved heartbreaks, career anxieties, and the changing dynamics of their relationships.",
       "poster_path": "/pvkFU4eZcJdxnWnUX8uIcPFKmfV.jpg",
       "backdrop_path": "/jm0RHq7CUKTbC3fZHiT2RinzYHh.jpg",
       "vote_average": null,
@@ -2450,22 +2120,60 @@
       ]
     },
     {
-      "key": "baba-2026",
-      "tmdb_id": 1539084,
+      "key": "makkal-kaavalan-2026",
+      "tmdb_id": 1503283,
       "media": "movie",
-      "title": "Baba",
-      "original_title": "বাবা",
+      "title": "Makkal Kaavalan",
+      "original_title": "மக்கள் காவலன்",
       "year": 2026,
       "release_date": "2026-12-04",
-      "overview": "Gourab, a journalist raised in an orphanage, dreams of becoming the perfect father more than a successful reporter. But when a dangerous child trafficking racket terrorizes Kolkata, he is forced to balance his duties as a husband, father, and journalist while risking everything to protect innocent children and uncover the truth.",
-      "poster_path": "/wVyYK6FhlJUcOrzrcV6gLauU0fz.jpg",
-      "backdrop_path": null,
+      "overview": "A simple man is determined to live with dignity until a corrupt system leaves him with just two choices: surrender or resist. What begins as one man's struggle for survival grows into something far larger, forcing him to become a leader he never sought to be. As the battle intensifies, the price of resistance mounts, and the line between an ordinary man and a people's hero begins to disappear.",
+      "poster_path": "/jJfKOTpZEquF6Z8ETwGMnAdUoug.jpg",
+      "backdrop_path": "/aT0Wxs6QeILhYHUBRdLi38iPWZX.jpg",
       "vote_average": null,
       "vote_count": 0,
-      "original_language": "bn",
+      "original_language": "ta",
       "genre_ids": [
         28,
+        80,
         18
+      ]
+    },
+    {
+      "key": "padayaatra-2026",
+      "tmdb_id": 1569041,
+      "media": "movie",
+      "title": "Padayaatra",
+      "original_title": "പദയാത്ര",
+      "year": 2026,
+      "release_date": "2026-12-04",
+      "overview": "",
+      "poster_path": "/iYHKS5AgfzAulkFWEPraUO7pkbr.jpg",
+      "backdrop_path": "/oZF81cFqfmJ9BmssRlKGYuDtvHk.jpg",
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "ml",
+      "genre_ids": [
+        18
+      ]
+    },
+    {
+      "key": "father-2026",
+      "tmdb_id": 1767120,
+      "media": "movie",
+      "title": "Father",
+      "original_title": "ಫಾದರ್",
+      "year": 2026,
+      "release_date": "2026-12-04",
+      "overview": "",
+      "poster_path": "/rxpxKTIDkvg5oWHTof3TSmTNg0X.jpg",
+      "backdrop_path": "/cpoKEj1sIsUHNg0NPfU8dQ40JMJ.jpg",
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "kn",
+      "genre_ids": [
+        18,
+        10751
       ]
     },
     {
@@ -2488,6 +2196,83 @@
       ]
     },
     {
+      "key": "marriage-party-2026",
+      "tmdb_id": 1782793,
+      "media": "movie",
+      "title": "Marriage Party",
+      "original_title": "Marriage Party",
+      "year": 2026,
+      "release_date": "2026-12-04",
+      "overview": "A coastal Karnataka village wedding becomes the center of a series of hilarious and unexpected incidents. As family traditions relationships and village characters collide, the celebrations turn into chaos, bringing comedy horror and drama",
+      "poster_path": "/iZJXnO4WKkoKwJ5osLH5iPzMW6I.jpg",
+      "backdrop_path": null,
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "kn",
+      "genre_ids": [
+        35,
+        18
+      ]
+    },
+    {
+      "key": "devi-mahathme-2026",
+      "tmdb_id": 1721040,
+      "media": "movie",
+      "title": "Devi Mahathme",
+      "original_title": "ದೇವಿ ಮಹಾತ್ಮೆ",
+      "year": 2026,
+      "release_date": "2026-12-04",
+      "overview": "In Kundapura, Shankranna is a respected figure whose presence touches many lives. But when an unexpected incident forces him to withdraw, everything changes. What happens when Shankranna steps away?",
+      "poster_path": "/gnKmHpn3kAXE4AyLiCV5BcH0tAy.jpg",
+      "backdrop_path": "/dVPBeu7uShLw1IBFLCR9Zey5xje.jpg",
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "kn",
+      "genre_ids": [
+        53,
+        18
+      ]
+    },
+    {
+      "key": "all-about-weddings-2026",
+      "tmdb_id": 1543476,
+      "media": "movie",
+      "title": "All About Weddings",
+      "original_title": "বিয়ে ফিয়ে নিয়ে",
+      "year": 2026,
+      "release_date": "2026-12-04",
+      "overview": "Set against the vibrant backdrop of a traditional Bengali wedding in Cooch Behar, Biye Fiye Niye is a witty, contemporary exploration of love, friendship, and the evolving institution of marriage. On the surface, it's the joyous celebration of Sromona, a young woman finally ready to marry Rohan, a charming Delhi-based groom. But as the guests—friends and family from both sides—gather in festive fervor, a complex web of relationships and secrets begins to unravel.",
+      "poster_path": "/ytK57mv8mRh0eA8yXd1Ja7k00JR.jpg",
+      "backdrop_path": null,
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "bn",
+      "genre_ids": [
+        18,
+        10749
+      ]
+    },
+    {
+      "key": "mahaveer-karna-2026",
+      "tmdb_id": 1754328,
+      "media": "movie",
+      "title": "Mahaveer Karna",
+      "original_title": "మహావీర్ కర్ణ",
+      "year": 2026,
+      "release_date": "2026-12-04",
+      "overview": "Based on the Mahabharata, Mahaveer Karna chronicles the tragic, heroic journey of one of the epic’s most complex warriors. Celebrated for his unwavering loyalty and boundless generosity, Karna confronts a lifetime of societal rejection, testing the limits of friendship, honour, and fate.",
+      "poster_path": "/AkNUpyCIPfr5E57jDrTYJouqXL5.jpg",
+      "backdrop_path": null,
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "te",
+      "genre_ids": [
+        28,
+        18,
+        12
+      ]
+    },
+    {
       "key": "irandu-vaanam-2026",
       "tmdb_id": 1318314,
       "media": "movie",
@@ -2496,7 +2281,7 @@
       "year": 2026,
       "release_date": "2026-12-11",
       "overview": "",
-      "poster_path": "/krpKed84YWgXLOUDtvwPnbqIPhB.jpg",
+      "poster_path": "/7G71CQINlT9lFlT9xxTrwdqnUfs.jpg",
       "backdrop_path": "/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg",
       "vote_average": null,
       "vote_count": 0,
@@ -2505,26 +2290,6 @@
         10749,
         14,
         878
-      ]
-    },
-    {
-      "key": "idupu-kayitham-2026",
-      "tmdb_id": 1619638,
-      "media": "movie",
-      "title": "Idupu Kayitham",
-      "original_title": "ఇడుపు కాయితం",
-      "year": 2026,
-      "release_date": "2026-12-11",
-      "overview": "",
-      "poster_path": "/Q60YgcCSgXy9BIuk6GSpbNBIcc.jpg",
-      "backdrop_path": null,
-      "vote_average": null,
-      "vote_count": 0,
-      "original_language": "te",
-      "genre_ids": [
-        10749,
-        35,
-        18
       ]
     },
     {
@@ -2563,6 +2328,164 @@
       "genre_ids": [
         10749,
         35
+      ]
+    },
+    {
+      "key": "idupu-kayitham-2026",
+      "tmdb_id": 1619638,
+      "media": "movie",
+      "title": "Idupu Kayitham",
+      "original_title": "ఇడుపు కాయితం",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "overview": "",
+      "poster_path": "/Q60YgcCSgXy9BIuk6GSpbNBIcc.jpg",
+      "backdrop_path": null,
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "te",
+      "genre_ids": [
+        10749,
+        35,
+        18
+      ]
+    },
+    {
+      "key": "mr-and-mrs-grey-2026",
+      "tmdb_id": 1815854,
+      "media": "movie",
+      "title": "Mr & Mrs Grey",
+      "original_title": "Mr & Mrs Grey",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "overview": "Beneath the surface of Chahat and Manav’s marriage lies a world of desire, obsession and secrets. As love turns into a dangerous game, the line between what’s right and what’s wrong begins to blur.  Because in their world, nothing is black or white. Everything is Grey.",
+      "poster_path": "/cQH3XPV97MLdJ5oEmWFW66zCJMp.jpg",
+      "backdrop_path": "/zLQaHRQoNp3ajngC6YTauNes3Pv.jpg",
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "hi",
+      "genre_ids": [
+        18,
+        9648,
+        53
+      ]
+    },
+    {
+      "key": "606-2026",
+      "tmdb_id": 1824669,
+      "media": "movie",
+      "title": "606",
+      "original_title": "606",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "overview": "A father’s love knows no boundaries,but what happens when the path to his daughter lies beyond the boundaries of reality?  When supernatural forces drag his daughter into an unknown world, he risks everything, venturing into terrifying dimensions where fear, mystery, and impossible truths stand between him and the only person he cannot afford to lose.",
+      "poster_path": "/bcNDK5IffvYlzzwCXvLdOU54lSf.jpg",
+      "backdrop_path": "/r8CdDBeCCPLJDqxxLLOW5Fxf1GN.jpg",
+      "vote_average": 5,
+      "vote_count": 1,
+      "original_language": "ta",
+      "genre_ids": [
+        14,
+        9648,
+        53
+      ]
+    },
+    {
+      "key": "nh-99-2026",
+      "tmdb_id": 1828131,
+      "media": "movie",
+      "title": "NH 99",
+      "original_title": "NH 99",
+      "year": 2026,
+      "release_date": "2026-12-11",
+      "overview": "",
+      "poster_path": "/fqPnOMCBwfxhYLs4LmoYgNoVYqc.jpg",
+      "backdrop_path": null,
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "hi",
+      "genre_ids": [
+        27,
+        35,
+        12
+      ]
+    },
+    {
+      "key": "avengers-doomsday-2026",
+      "tmdb_id": 1003596,
+      "media": "movie",
+      "title": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "year": 2026,
+      "release_date": "2026-12-17",
+      "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+      "poster_path": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
+      "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "en",
+      "genre_ids": [
+        878,
+        28,
+        12
+      ]
+    },
+    {
+      "key": "dune-part-three-2026",
+      "tmdb_id": 1170608,
+      "media": "movie",
+      "title": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "year": 2026,
+      "release_date": "2026-12-18",
+      "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "poster_path": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+      "backdrop_path": "/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "en",
+      "genre_ids": [
+        878,
+        12
+      ]
+    },
+    {
+      "key": "alcohol-2026",
+      "tmdb_id": 1403166,
+      "media": "movie",
+      "title": "Alcohol",
+      "original_title": "ఆల్కహాల్",
+      "year": 2026,
+      "release_date": "2026-12-18",
+      "overview": "",
+      "poster_path": "/staEYWetClEFKM9fpbKZHeaTIa5.jpg",
+      "backdrop_path": "/sSM3mb7Jvpia9c2yS3qNml7iYFH.jpg",
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "te",
+      "genre_ids": [
+        18,
+        53
+      ]
+    },
+    {
+      "key": "navoria-2026",
+      "tmdb_id": 1827631,
+      "media": "movie",
+      "title": "Navoria",
+      "original_title": "நவோரியா",
+      "year": 2026,
+      "release_date": "2026-12-18",
+      "overview": "",
+      "poster_path": "/6dYxa367Qr54DWG0tm4obv6G9k6.jpg",
+      "backdrop_path": null,
+      "vote_average": null,
+      "vote_count": 0,
+      "original_language": "ta",
+      "genre_ids": [
+        12,
+        35,
+        14
       ]
     }
   ]

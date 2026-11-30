@@ -26,18 +26,18 @@
     "JP"
   ],
   "vote_average": 8.5,
-  "vote_count": 19273,
-  "popularity": 45.3146,
-  "poster_path": "/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg",
-  "backdrop_path": "/m4TUa2ciEWSlk37rOsjiSIvZDXE.jpg",
+  "vote_count": 19321,
+  "popularity": 42.9333,
+  "poster_path": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+  "backdrop_path": "/dyJvKsNs2KP8qQnAXbRwDjblViy.jpg",
   "trailer_key": "GAp2_0JJskk",
   "imdb_id": "tt0245429",
   "ratings": {
     "imdb": 8.6,
     "imdb_votes": 988028,
-    "rt": 96,
+    "rt": null,
     "metacritic": 96,
-    "refreshed_at": "2026-11-23T12:39:17.151Z"
+    "refreshed_at": "2026-11-30T13:39:49.891Z"
   },
   "providers": {
     "flatrate": [
@@ -51,5 +51,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:17.151Z"
+  "providers_refreshed_at": "2026-11-30T13:39:49.891Z"
 }

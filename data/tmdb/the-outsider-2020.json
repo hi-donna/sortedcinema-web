@@ -9,7 +9,7 @@
   "tmdb_id": 800730,
   "media": "movie",
   "title": "The Outsider",
-  "original_title": "L’intrús",
+  "original_title": "L'intrús",
   "year": 2020,
   "release_date": "2020-11-06",
   "runtime": 10,
@@ -24,7 +24,7 @@
   ],
   "vote_average": 4.8,
   "vote_count": 5,
-  "popularity": 0.2739,
+  "popularity": 0.2125,
   "poster_path": "/2M6j1w5uqGiVsTc1NYSQoA4zIXY.jpg",
   "backdrop_path": null,
   "trailer_key": null,
@@ -34,7 +34,7 @@
     "imdb_votes": 7,
     "rt": null,
     "metacritic": null,
-    "refreshed_at": "2026-11-23T12:39:03.113Z"
+    "refreshed_at": "2026-11-30T13:39:33.125Z"
   },
   "providers": {
     "flatrate": [],
@@ -42,5 +42,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:03.113Z"
+  "providers_refreshed_at": "2026-11-30T13:39:33.125Z"
 }

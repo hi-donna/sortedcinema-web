@@ -23,8 +23,8 @@
     "IR"
   ],
   "vote_average": 7.7,
-  "vote_count": 754,
-  "popularity": 4.3321,
+  "vote_count": 756,
+  "popularity": 3.5838,
   "poster_path": "/vgPwjgbSdbYWrS1ty8TIZtmi6Tn.jpg",
   "backdrop_path": "/44SNTCSZTdbF5bzgUy4IfPV3DUq.jpg",
   "trailer_key": "ukmYdGwVqPg",
@@ -34,7 +34,7 @@
     "imdb_votes": 45325,
     "rt": null,
     "metacritic": 80,
-    "refreshed_at": "2026-11-23T12:39:16.739Z"
+    "refreshed_at": "2026-11-30T13:39:49.174Z"
   },
   "providers": {
     "flatrate": [],
@@ -42,5 +42,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:16.739Z"
+  "providers_refreshed_at": "2026-11-30T13:39:49.174Z"
 }

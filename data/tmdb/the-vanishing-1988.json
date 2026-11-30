@@ -24,9 +24,9 @@
     "NL"
   ],
   "vote_average": 7.4,
-  "vote_count": 921,
-  "popularity": 4.037,
-  "poster_path": "/eE5bbuRJluooG2MjEAsLEYyuJoa.jpg",
+  "vote_count": 923,
+  "popularity": 40.6835,
+  "poster_path": "/cyOC0KO1aMikFHPBnZ0OG63TLzO.jpg",
   "backdrop_path": "/gcXbxHjkUwLV4HrE2oJcbP7UGTA.jpg",
   "trailer_key": "KlO2oIieI44",
   "imdb_id": "tt0096163",
@@ -35,7 +35,7 @@
     "imdb_votes": 57436,
     "rt": null,
     "metacritic": null,
-    "refreshed_at": "2026-11-23T12:39:04.774Z"
+    "refreshed_at": "2026-11-30T13:39:34.980Z"
   },
   "providers": {
     "flatrate": [],
@@ -43,5 +43,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-23T12:39:04.774Z"
+  "providers_refreshed_at": "2026-11-30T13:39:34.980Z"
 }
