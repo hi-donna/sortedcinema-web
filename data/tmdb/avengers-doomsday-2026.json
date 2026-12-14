@@ -11,8 +11,8 @@
   "title": "Avengers: Doomsday",
   "original_title": "Avengers: Doomsday",
   "year": 2026,
-  "release_date": "2026-12-16",
-  "runtime": 151,
+  "release_date": "2026-12-15",
+  "runtime": 152,
   "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
   "tagline": "Meet your doom.",
   "genres": [
@@ -24,11 +24,11 @@
   "origin_country": [
     "US"
   ],
-  "vote_average": null,
-  "vote_count": 0,
-  "popularity": 263.0783,
-  "poster_path": "/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
-  "backdrop_path": "/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+  "vote_average": 7.7,
+  "vote_count": 36,
+  "popularity": 410.705,
+  "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
+  "backdrop_path": "/tXNt66khUBZcusc22INKCeGRr4l.jpg",
   "trailer_key": "Wb8Tq_HD4E8",
   "imdb_id": "tt21357150",
   "ratings": {
@@ -36,7 +36,7 @@
     "imdb_votes": null,
     "rt": null,
     "metacritic": null,
-    "refreshed_at": "2026-11-30T13:39:53.686Z"
+    "refreshed_at": "2026-12-14T19:14:01.560Z"
   },
   "providers": {
     "flatrate": [],
@@ -44,5 +44,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:53.686Z"
+  "providers_refreshed_at": "2026-12-14T19:14:01.560Z"
 }

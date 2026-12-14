@@ -16,16 +16,15 @@
   "overview": "A slick New York publicist who picks up a ringing receiver in a phone booth is told that if he hangs up, he'll be killed... and the little red light from a laser rifle sight is proof that the caller isn't kidding.",
   "tagline": "No options. No lies. No fear. No deals. Just keep talking.",
   "genres": [
-    "Thriller",
-    "Crime"
+    "Thriller"
   ],
   "original_language": "en",
   "origin_country": [
     "US"
   ],
   "vote_average": 6.9,
-  "vote_count": 4450,
-  "popularity": 6.2674,
+  "vote_count": 4482,
+  "popularity": 6.0986,
   "poster_path": "/5bRvXrcLmYz9ZNQsPIPqs7HVwb2.jpg",
   "backdrop_path": "/7JI7LrqD53rRVUBC0hoce65bDpb.jpg",
   "trailer_key": "PEDTSk69HcA",
@@ -33,9 +32,9 @@
   "ratings": {
     "imdb": 7.1,
     "imdb_votes": 304481,
-    "rt": null,
+    "rt": 71,
     "metacritic": 56,
-    "refreshed_at": "2026-11-30T13:39:40.402Z"
+    "refreshed_at": "2026-12-14T19:13:48.659Z"
   },
   "providers": {
     "flatrate": [],
@@ -55,5 +54,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:40.402Z"
+  "providers_refreshed_at": "2026-12-14T19:13:48.659Z"
 }

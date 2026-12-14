@@ -25,26 +25,21 @@
     "US"
   ],
   "vote_average": 7.4,
-  "vote_count": 17980,
-  "popularity": 26.5238,
+  "vote_count": 18077,
+  "popularity": 28.593,
   "poster_path": "/4q2NNj4S5dG2RLF9CpXsej7yXl.jpg",
-  "backdrop_path": "/vamhMTvh9m9zFHDoR0v1nRtf6T4.jpg",
+  "backdrop_path": "/34jW8LvjRplM8Pv06cBFDpLlenR.jpg",
   "trailer_key": "LFoz8ZJWmPs",
   "imdb_id": "tt6320628",
   "ratings": {
     "imdb": 7.3,
     "imdb_votes": 679031,
-    "rt": null,
+    "rt": 91,
     "metacritic": 69,
-    "refreshed_at": "2026-11-30T13:39:43.253Z"
+    "refreshed_at": "2026-12-14T19:13:51.850Z"
   },
   "providers": {
     "flatrate": [
-      {
-        "name": "Netflix",
-        "slug": "netflix",
-        "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-      },
       {
         "name": "Prime Video",
         "slug": "prime-video",
@@ -112,5 +107,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:43.253Z"
+  "providers_refreshed_at": "2026-12-14T19:13:51.850Z"
 }

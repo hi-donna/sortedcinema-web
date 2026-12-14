@@ -13,7 +13,7 @@
   "year": 1962,
   "release_date": "1962-04-11",
   "runtime": 90,
-  "overview": "Agnès Varda eloquently captures Paris in the sixties with this real-time portrait of a singer set adrift in the city as she awaits test results of a biopsy. A chronicle of the minutes of one woman’s life, Cléo from 5 to 7 is a spirited mix of vivid vérité and melodrama, featuring a score by Michel Legrand and cameos by Jean-Luc Godard and Anna Karina.",
+  "overview": "Paris, in the 1960s. A singer drifts around the city as she awaits test results of a biopsy.",
   "tagline": "The whole world... has made an appointment with...",
   "genres": [
     "Drama"
@@ -23,8 +23,8 @@
     "FR"
   ],
   "vote_average": 7.7,
-  "vote_count": 831,
-  "popularity": 4.1797,
+  "vote_count": 840,
+  "popularity": 4.174,
   "poster_path": "/oelBStY4xpguaplRv15P3Za7Xsr.jpg",
   "backdrop_path": "/oyatchDPpS4I9jpIIezFJGrmXcR.jpg",
   "trailer_key": "sRR0_VJFqwg",
@@ -32,9 +32,9 @@
   "ratings": {
     "imdb": 7.8,
     "imdb_votes": 32375,
-    "rt": null,
+    "rt": 93,
     "metacritic": 87,
-    "refreshed_at": "2026-11-30T13:39:48.358Z"
+    "refreshed_at": "2026-12-14T19:13:56.011Z"
   },
   "providers": {
     "flatrate": [
@@ -53,5 +53,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:48.358Z"
+  "providers_refreshed_at": "2026-12-14T19:13:56.011Z"
 }

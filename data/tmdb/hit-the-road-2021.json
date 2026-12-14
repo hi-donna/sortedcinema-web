@@ -17,15 +17,16 @@
   "tagline": "",
   "genres": [
     "Comedy",
-    "Drama"
+    "Drama",
+    "Music"
   ],
   "original_language": "fa",
   "origin_country": [
     "IR"
   ],
   "vote_average": 6.8,
-  "vote_count": 161,
-  "popularity": 1.2769,
+  "vote_count": 163,
+  "popularity": 1.132,
   "poster_path": "/vJziqfgyEmY1kimb1vbMqEJdYKI.jpg",
   "backdrop_path": "/tjp0zRqvbseghJ8rtJwmfFh2oN0.jpg",
   "trailer_key": "imQTdOg9FCQ",
@@ -33,9 +34,9 @@
   "ratings": {
     "imdb": 7.2,
     "imdb_votes": 9258,
-    "rt": null,
+    "rt": 95,
     "metacritic": 91,
-    "refreshed_at": "2026-11-30T13:39:49.185Z"
+    "refreshed_at": "2026-12-14T19:13:57.050Z"
   },
   "providers": {
     "flatrate": [],
@@ -43,5 +44,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:49.185Z"
+  "providers_refreshed_at": "2026-12-14T19:13:57.050Z"
 }

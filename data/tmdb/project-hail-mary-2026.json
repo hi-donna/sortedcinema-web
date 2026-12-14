@@ -17,25 +17,26 @@
   "tagline": "Believe in the Hail Mary.",
   "genres": [
     "Science Fiction",
-    "Adventure"
+    "Adventure",
+    "Comedy"
   ],
   "original_language": "en",
   "origin_country": [
     "US"
   ],
   "vote_average": 8.6,
-  "vote_count": 9082,
-  "popularity": 62.0281,
+  "vote_count": 9283,
+  "popularity": 71.7684,
   "poster_path": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
-  "backdrop_path": "/8Tfys3mDZVp4tNoH2ktm06a0Tau.jpg",
+  "backdrop_path": "/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
   "trailer_key": "Q2UjkMU_ZWQ",
   "imdb_id": "tt12042730",
   "ratings": {
     "imdb": 8.2,
     "imdb_votes": 600141,
-    "rt": null,
+    "rt": 95,
     "metacritic": 77,
-    "refreshed_at": "2026-11-30T13:39:52.724Z"
+    "refreshed_at": "2026-12-14T19:14:00.110Z"
   },
   "providers": {
     "flatrate": [
@@ -66,5 +67,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:52.724Z"
+  "providers_refreshed_at": "2026-12-14T19:14:00.110Z"
 }

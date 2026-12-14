@@ -25,8 +25,8 @@
     "AR"
   ],
   "vote_average": 7.9,
-  "vote_count": 3972,
-  "popularity": 6.1396,
+  "vote_count": 4002,
+  "popularity": 6.8062,
   "poster_path": "/vmeCDuWJ6B2cqi9f3QFyIwRKqFV.jpg",
   "backdrop_path": "/dHnki2Dh6lbOtfksrh8H5lg08f5.jpg",
   "trailer_key": "Utq0aDEp084",
@@ -34,9 +34,9 @@
   "ratings": {
     "imdb": 8.1,
     "imdb_votes": 242144,
-    "rt": null,
+    "rt": 94,
     "metacritic": 77,
-    "refreshed_at": "2026-11-30T13:39:50.441Z"
+    "refreshed_at": "2026-12-14T19:13:57.850Z"
   },
   "providers": {
     "flatrate": [
@@ -62,5 +62,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:50.441Z"
+  "providers_refreshed_at": "2026-12-14T19:13:57.850Z"
 }

@@ -23,9 +23,9 @@
   "origin_country": [
     "US"
   ],
-  "vote_average": 8.6,
-  "vote_count": 4811,
-  "popularity": 34.197,
+  "vote_average": 8.5,
+  "vote_count": 4896,
+  "popularity": 31.3296,
   "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
   "backdrop_path": "/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
   "trailer_key": "k-YAcjaLuSI",
@@ -33,9 +33,9 @@
   "ratings": {
     "imdb": 7.3,
     "imdb_votes": 199903,
-    "rt": null,
+    "rt": 38,
     "metacritic": 39,
-    "refreshed_at": "2026-11-30T13:39:53.130Z"
+    "refreshed_at": "2026-12-14T19:14:00.379Z"
   },
   "providers": {
     "flatrate": [
@@ -52,6 +52,11 @@
         "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
       },
       {
+        "name": "ZEE5",
+        "slug": "zee5",
+        "logo": "/uQvhdtB8skccsGHmvKi3y5bqBsX.png"
+      },
+      {
         "name": "Prime Video",
         "slug": "prime-video",
         "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
@@ -66,5 +71,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:53.130Z"
+  "providers_refreshed_at": "2026-12-14T19:14:00.379Z"
 }

@@ -24,10 +24,10 @@
     "BR"
   ],
   "vote_average": 7.9,
-  "vote_count": 1238,
-  "popularity": 7.2559,
+  "vote_count": 1269,
+  "popularity": 7.9748,
   "poster_path": "/gZnsMbhCvhzAQlKaVpeFRHYjGyb.jpg",
-  "backdrop_path": "/j9uruwRe9qM8RnP758dF7ISB8Bj.jpg",
+  "backdrop_path": "/x0pkoGlwWdkzRxgQioD3cUG0awu.jpg",
   "trailer_key": "Eo49pAwMxKQ",
   "imdb_id": "tt14961016",
   "ratings": {
@@ -35,7 +35,7 @@
     "imdb_votes": 172260,
     "rt": null,
     "metacritic": 85,
-    "refreshed_at": "2026-11-30T13:39:50.839Z"
+    "refreshed_at": "2026-12-14T19:13:58.369Z"
   },
   "providers": {
     "flatrate": [],
@@ -49,5 +49,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:50.839Z"
+  "providers_refreshed_at": "2026-12-14T19:13:58.369Z"
 }

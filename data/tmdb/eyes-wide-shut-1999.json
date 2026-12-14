@@ -26,18 +26,18 @@
     "US"
   ],
   "vote_average": 7.5,
-  "vote_count": 7509,
-  "popularity": 15.9704,
+  "vote_count": 7568,
+  "popularity": 22.2647,
   "poster_path": "/knEIz1eNGl5MQDbrEAVWA7iRqF9.jpg",
-  "backdrop_path": "/cAZ87S5bONxKMMAlPxK8LZvdOcm.jpg",
+  "backdrop_path": "/aC6wW62V6b0csr5iUnbOjYAqfhg.jpg",
   "trailer_key": "qku0sbMkFZo",
   "imdb_id": "tt0120663",
   "ratings": {
     "imdb": 7.5,
     "imdb_votes": 440834,
-    "rt": null,
+    "rt": 79,
     "metacritic": 69,
-    "refreshed_at": "2026-11-30T13:39:38.523Z"
+    "refreshed_at": "2026-12-14T19:13:47.573Z"
   },
   "providers": {
     "flatrate": [
@@ -52,11 +52,6 @@
         "name": "Apple TV Store",
         "slug": "apple-tv-store",
         "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-      },
-      {
-        "name": "Prime Video",
-        "slug": "prime-video",
-        "logo": "/jn6TLbtaTZntTRX9UYucHJvpQx1.png"
       }
     ],
     "buy": [
@@ -68,5 +63,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:38.523Z"
+  "providers_refreshed_at": "2026-12-14T19:13:47.573Z"
 }

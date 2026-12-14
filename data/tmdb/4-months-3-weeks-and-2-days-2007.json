@@ -23,18 +23,18 @@
     "RO"
   ],
   "vote_average": 7.5,
-  "vote_count": 877,
-  "popularity": 3.6507,
-  "poster_path": "/uvultM4L6xOgs2H0yVCYs4nZPV0.jpg",
+  "vote_count": 886,
+  "popularity": 3.0402,
+  "poster_path": "/x0WKyEQD5GHnczhkKACAaWtPjFr.jpg",
   "backdrop_path": "/phYwx0HKSdcQyOuK5bMMO8woETT.jpg",
   "trailer_key": "UjS7v4AEYco",
   "imdb_id": "tt1032846",
   "ratings": {
     "imdb": 7.9,
     "imdb_votes": 66643,
-    "rt": null,
+    "rt": 96,
     "metacritic": 97,
-    "refreshed_at": "2026-11-30T13:39:47.760Z"
+    "refreshed_at": "2026-12-14T19:13:55.219Z"
   },
   "providers": {
     "flatrate": [],
@@ -42,5 +42,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:47.760Z"
+  "providers_refreshed_at": "2026-12-14T19:13:55.219Z"
 }

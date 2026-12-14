@@ -24,8 +24,8 @@
     "FR"
   ],
   "vote_average": 8.3,
-  "vote_count": 19137,
-  "popularity": 25.1329,
+  "vote_count": 19208,
+  "popularity": 20.1714,
   "poster_path": "/1QU7HKgsQbGpzsJbJK4pAVQV9F5.jpg",
   "backdrop_path": "/q6OGlZ1KMEb14AC8KbPCxyNOal6.jpg",
   "trailer_key": "dvdJ--DV0Uo",
@@ -33,9 +33,9 @@
   "ratings": {
     "imdb": 8.5,
     "imdb_votes": 1044758,
-    "rt": null,
+    "rt": 75,
     "metacritic": 57,
-    "refreshed_at": "2026-11-30T13:39:48.155Z"
+    "refreshed_at": "2026-12-14T19:13:55.468Z"
   },
   "providers": {
     "flatrate": [],
@@ -43,5 +43,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:48.155Z"
+  "providers_refreshed_at": "2026-12-14T19:13:55.468Z"
 }

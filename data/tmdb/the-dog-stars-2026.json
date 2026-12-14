@@ -24,9 +24,9 @@
   "origin_country": [
     "US"
   ],
-  "vote_average": 7.2,
-  "vote_count": 1095,
-  "popularity": 41.8423,
+  "vote_average": 7.1,
+  "vote_count": 1269,
+  "popularity": 36.2381,
   "poster_path": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
   "backdrop_path": "/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
   "trailer_key": "-xSxaE1ClEE",
@@ -34,15 +34,21 @@
   "ratings": {
     "imdb": 6.2,
     "imdb_votes": 34523,
-    "rt": null,
+    "rt": 42,
     "metacritic": 49,
-    "refreshed_at": "2026-11-30T13:39:53.458Z"
+    "refreshed_at": "2026-12-14T19:14:00.334Z"
   },
   "providers": {
-    "flatrate": [],
+    "flatrate": [
+      {
+        "name": "JioHotstar",
+        "slug": "jiohotstar",
+        "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
+      }
+    ],
     "rent": [],
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:53.458Z"
+  "providers_refreshed_at": "2026-12-14T19:14:00.334Z"
 }

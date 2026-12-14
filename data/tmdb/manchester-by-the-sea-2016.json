@@ -22,9 +22,9 @@
   "origin_country": [
     "US"
   ],
-  "vote_average": 7.5,
-  "vote_count": 6692,
-  "popularity": 10.9436,
+  "vote_average": 7.6,
+  "vote_count": 6724,
+  "popularity": 11.7343,
   "poster_path": "/o9VXYOuaJxCEKOxbA86xqtwmqYn.jpg",
   "backdrop_path": "/fjk4eE8Ypke4YLv5A3ArDH4GzYH.jpg",
   "trailer_key": "NxQmuJnrjxg",
@@ -32,12 +32,18 @@
   "ratings": {
     "imdb": 7.8,
     "imdb_votes": 364375,
-    "rt": null,
+    "rt": 96,
     "metacritic": 96,
-    "refreshed_at": "2026-11-30T13:39:41.212Z"
+    "refreshed_at": "2026-12-14T19:13:49.531Z"
   },
   "providers": {
-    "flatrate": [],
+    "flatrate": [
+      {
+        "name": "JioHotstar",
+        "slug": "jiohotstar",
+        "logo": "/ledoS6EgdjTNq8F1e6wubUQer18.png"
+      }
+    ],
     "rent": [
       {
         "name": "Apple TV Store",
@@ -69,5 +75,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:41.212Z"
+  "providers_refreshed_at": "2026-12-14T19:13:49.531Z"
 }

@@ -23,9 +23,9 @@
   "origin_country": [
     "IN"
   ],
-  "vote_average": 7.5,
-  "vote_count": 77,
-  "popularity": 0.7389,
+  "vote_average": 7.6,
+  "vote_count": 78,
+  "popularity": 0.8249,
   "poster_path": "/d8K4ZI1RSxMkIIwu5cuvZmzwohq.jpg",
   "backdrop_path": "/vBId5iBnayC6yyqKFeX9shSaoCQ.jpg",
   "trailer_key": "iShPI_JF524",
@@ -33,9 +33,9 @@
   "ratings": {
     "imdb": 8.3,
     "imdb_votes": 16627,
-    "rt": null,
+    "rt": 100,
     "metacritic": null,
-    "refreshed_at": "2026-11-30T13:39:40.600Z"
+    "refreshed_at": "2026-12-14T19:13:48.796Z"
   },
   "providers": {
     "flatrate": [
@@ -71,5 +71,5 @@
     ],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:40.600Z"
+  "providers_refreshed_at": "2026-12-14T19:13:48.797Z"
 }

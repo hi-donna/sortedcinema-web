@@ -24,8 +24,8 @@
     "DK"
   ],
   "vote_average": 7.8,
-  "vote_count": 2127,
-  "popularity": 5.3934,
+  "vote_count": 2140,
+  "popularity": 6.3225,
   "poster_path": "/pWzOfTJRZHPNO1VNrMnNFqRcJwg.jpg",
   "backdrop_path": "/vxvzf0cGtFY2Vpw5ULWumCIW6Ri.jpg",
   "trailer_key": "ddcCwLqtT8w",
@@ -33,9 +33,9 @@
   "ratings": {
     "imdb": 7.9,
     "imdb_votes": 125382,
-    "rt": null,
+    "rt": 69,
     "metacritic": 63,
-    "refreshed_at": "2026-11-30T13:39:38.045Z"
+    "refreshed_at": "2026-12-14T19:13:46.835Z"
   },
   "providers": {
     "flatrate": [
@@ -54,5 +54,5 @@
     "buy": [],
     "free": []
   },
-  "providers_refreshed_at": "2026-11-30T13:39:38.045Z"
+  "providers_refreshed_at": "2026-12-14T19:13:46.835Z"
 }
